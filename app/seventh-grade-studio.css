@@ -1,0 +1,171 @@
+.sg-material-switch,.sg-exercise-tabs{margin:0 0 24px}
+.sg-exercise-panel[hidden]{display:none!important}
+.sg-reading-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:start}
+.sg-reading-content{min-width:0}
+.sg-reading-content>h3{font:normal 34px Georgia,'Times New Roman',serif;color:var(--blue-dark);margin:0 0 12px}
+.sg-author{font:20px Georgia,serif;margin:0 0 8px;color:var(--blue-dark)}
+.sg-publication{font-size:12px;color:#61748b;margin:0 0 24px}
+.sg-story{font:18px/1.85 Georgia,'Times New Roman',serif;color:#2b333c;overflow-wrap:break-word}
+.sg-story p{margin:0 0 1em;orphans:3;widows:3}
+.sg-memo{position:sticky;top:24px;padding:18px;background:var(--blue-soft);border:2px solid #cbdcf2;border-radius:14px}
+.sg-memo h3{font-size:22px;margin:0 0 10px;color:var(--blue-dark)}
+.sg-memo p{font-size:12px;line-height:1.6;color:#536b84;margin:0 0 14px}
+.sg-memo label{display:block;margin-bottom:8px;font-size:12px;font-weight:700;color:var(--blue-dark)}
+.sg-memo textarea{width:100%;min-height:180px;height:330px;max-height:calc(100dvh - 210px);resize:vertical;padding:12px;border:1px solid #a8bdd6;border-radius:8px;background:#fff;color:#24374a;font:15px/1.7 Arial,sans-serif;box-sizing:border-box}
+.sg-memo textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.sg-memo #sg-memo-status{margin:10px 0 0;font-size:11px}
+.sg-reading-questions{margin-top:32px;padding-top:24px;border-top:2px solid #dbe9fb}
+.sg-reading-questions>h3{font-size:28px;color:var(--blue-dark);margin:0 0 18px}
+.sg-reading-questions li{break-inside:avoid;font-size:15px;line-height:1.6;margin-bottom:18px}
+.sg-reading-questions .answerLines{height:64px;border-bottom:1px solid #aebfd4;background:repeating-linear-gradient(transparent,transparent 30px,#aebfd4 31px,transparent 32px)}
+.sg-sheet{margin-top:24px;padding:26px;border:2px solid #cbdcf2;border-radius:16px;background:#fff;color:#24374a;font-size:14px;line-height:1.55}
+.sg-sheet .topline{display:flex;justify-content:space-between;font-size:10px;letter-spacing:1.4px;color:#637a94}
+.sg-sheet-title{font:normal 28px Georgia,serif;margin:14px 0 4px;color:var(--blue-dark)}
+.sg-sheet .byline{font-size:12px;margin:0 0 18px;color:#637a94}
+.sg-sheet h2{font-size:23px;margin:18px 0 14px;color:var(--blue-dark)}
+.sg-sheet h3:not(.sg-sheet-title){font-size:17px;margin:20px 0 8px;color:var(--blue-dark)}
+.sg-sheet .details,.sg-sheet .instruction,.sg-sheet .small,.sg-sheet .check{font-size:12px}
+.sg-sheet .question{margin-top:16px;break-inside:avoid}
+.sg-sheet .question p{margin:8px 0}
+.sg-sheet .line{height:26px;border-bottom:1px solid #afc2d8}
+.sg-sheet table{width:100%;border-collapse:collapse}
+.sg-sheet th,.sg-sheet td{border:1px solid #b9cce3;padding:9px;text-align:left;vertical-align:top}
+.sg-sheet tbody th{width:25%}
+.sg-sheet tbody td:empty{height:54px}
+.sg-sheet .vocab,.sg-sheet .compact{margin:14px 0}
+.sg-sheet .wordbank{padding:10px;border:1px dashed var(--blue);border-radius:8px;background:var(--blue-soft);text-align:center}
+.sg-sheet .answer{background:#fff09a;color:#111;padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sg-sheet .answer-response{line-height:1.5;margin:8px 0 14px}
+.sg-sheet .answer-label{font-size:12px;color:#63748a}
+.sg-sheet .key-note{padding:10px 12px;border-left:3px solid var(--blue);background:var(--blue-soft)}
+.sg-vocab-table .vocab-head,.sg-vocab-table .vocab-row{grid-template-columns:45px minmax(170px,1fr) minmax(0,1.6fr)}
+.sg-vocab-table strong>span{color:#3f5268;font-weight:500;font-size:12px;word-break:keep-all}
+.sg-vocab-table small{display:block;color:#63748a;font-size:11px;font-weight:400;margin-top:4px}
+@media(max-width:900px){.sg-reading-layout{grid-template-columns:minmax(0,1fr)}.sg-reading-content{grid-row:2}.sg-memo{grid-row:1;position:static}.sg-memo textarea{height:170px;max-height:none}}
+@media(max-width:600px){.sg-sheet{padding:18px}.sg-vocab-table .vocab-head,.sg-vocab-table .vocab-row{min-width:520px}}
+@media print{
+ .seventh-grade-material{position:absolute;inset:0;width:100%;padding:10mm!important}
+ .seventh-grade-material .sg-material-switch,.seventh-grade-material .sg-exercise-tabs,.seventh-grade-material .sg-memo,.seventh-grade-material .literature-vocab-section-heading button{display:none!important}
+ .seventh-grade-material .material-title-row{margin-bottom:5mm;padding-bottom:3mm;break-inside:avoid}
+ .seventh-grade-material .material-title-row h2{font-size:23pt;margin:1mm 0 0}
+ .sg-reading-layout{display:block!important}
+ .sg-reading-content>h3{font-size:26pt;margin-bottom:3mm}
+ .sg-author{font-size:13pt}
+ .sg-publication{font-size:9pt;margin-bottom:5mm}
+ .sg-story{font-size:12pt;line-height:1.5;color:#000}
+ .sg-story p{margin-bottom:3mm}
+ .sg-reading-questions{break-before:page;page-break-before:always;margin:0;padding:0;border:0}
+ .sg-reading-questions>h3{font-size:22pt;margin-bottom:5mm}
+ .sg-reading-questions li{font-size:11pt;line-height:1.4;margin-bottom:4mm}
+ .sg-reading-questions .answerLines{height:18mm}
+ .sg-sheet{margin:0;padding:0;border:0;border-radius:0;break-after:page;page-break-after:always;font-size:10.5pt;line-height:1.35}
+ .sg-sheet:last-child{break-after:auto;page-break-after:auto}
+ .sg-sheet-title{font-size:24pt;margin:3mm 0 1mm}
+ .sg-sheet h2{font-size:17pt;margin:4mm 0}
+ .sg-sheet h3:not(.sg-sheet-title){font-size:11.5pt;margin:5mm 0 2mm}
+ .sg-sheet .details,.sg-sheet .instruction,.sg-sheet .small,.sg-sheet .check,.sg-sheet .answer-label{font-size:9pt}
+ .sg-sheet .question{margin-top:3mm}
+ .sg-sheet .question p{margin:2mm 0}
+ .sg-sheet .line{height:6mm}
+ .sg-sheet .vocab,.sg-sheet .compact{margin:3mm 0}
+ .sg-sheet th,.sg-sheet td{padding:2mm;font-size:9pt;line-height:1.35}
+ .sg-sheet tbody td:empty{height:15mm}
+ .sg-sheet tr{break-inside:avoid}
+ .sg-sheet .answer-response{margin:2mm 0 3mm;line-height:1.4}
+ .sg-sheet .answer{background:#fff09a!important;color:#000!important}
+ .seventh-grade-material .literature-vocab-section,.seventh-grade-material .sentence-section{border:0;border-radius:0;background:#fff;margin:0;padding:0;box-shadow:none}
+ .sg-vocab-table .vocab-head,.sg-vocab-table .vocab-row{min-width:0;grid-template-columns:10mm minmax(45mm,1fr) minmax(0,1.6fr)}
+ .sg-vocab-table .vocab-row>*{padding:3mm;font-size:10pt}
+ .sg-vocab-table strong>span{font-size:9pt}
+ .sg-vocab-table small{font-size:8pt}
+ .sg-sentence-section{break-before:page;page-break-before:always}
+ .sg-sentence-section .sentence-practice{gap:2.5mm}
+ .sg-sentence-section .sentence-row{grid-template-columns:8mm 35mm 1fr;gap:3mm;break-inside:avoid}
+ .sg-sentence-section .sentence-row>b{width:6mm;height:6mm;border-radius:1mm;font-size:9pt}
+ .sg-sentence-section .sentence-row>strong{font-size:10pt;padding-top:1mm}
+ .sg-sentence-section .sentence-lines{min-height:13mm;background:none;border-bottom:1px solid #aebfd4;position:relative}
+ .sg-sentence-section .sentence-lines:before{content:"";position:absolute;left:0;right:0;top:6mm;border-top:1px solid #aebfd4}
+ body[data-print-seventh-grade="list"] .sg-sentence-section,body[data-print-seventh-grade="sentences"] .sg-vocab-list{display:none!important}
+ body[data-print-seventh-grade="sentences"] .sg-sentence-section{break-before:auto;page-break-before:auto}
+ body[data-print-seventh-grade="answers"] #sg-panel-questions,body[data-print-seventh-grade="questions"] #sg-panel-answers{display:none!important}
+ body[data-print-seventh-grade="answers"] #sg-panel-answers,body[data-print-seventh-grade="questions"] #sg-panel-questions{display:block!important}
+}
+
+.honest-reading { scroll-margin-top: 90px; }
+.honest-print-guide { margin: 0 0 1rem; font-size: 1rem; line-height: 1.65; }
+.honest-magazine-pages { display: block; width: 100%; height: min(78vh, 920px); min-height: 360px; border: 1px solid #b9cadc; }
+.honest-source { margin: .75rem 0 0; font-size: .9rem; }
+.honest-source a { margin-left: .5rem; color: var(--blue-dark); }
+
+.ransom-reading { scroll-margin-top: 90px; }
+.ransom-reading .sg-story { max-width: 74ch; margin-inline: auto; }
+.ransom-print-controls { display: grid; justify-items: end; gap: .4rem; text-align: right; }
+.ransom-print-controls small { font-size: .875rem; line-height: 1.45; }
+.ransom-print-bottom { margin-top: 1.5rem; }
+@media (max-width: 600px) {
+  .ransom-reading .material-title-row { align-items: flex-start; flex-direction: column; }
+  .ransom-reading .material-title-row .ransom-print-controls { justify-items: start; text-align: left; }
+}
+.ransom-reading blockquote { margin: 1.25em 0 1.25em 1em; padding-left: 1em; border-left: 2px solid #a8bdd1; }
+@media print {
+  .ransom-print-controls,
+  main:has(.ransom-reading) > :not(.library-section),
+  .library-section:has(.ransom-reading) > :not(.ransom-reading) { display: none !important; }
+  .library-section:has(.ransom-reading) { padding: 0; background: white; }
+  .ransom-reading.full-material { position: static; margin: 0; padding: 0 !important; border: 0; border-radius: 0; box-shadow: none; }
+  .ransom-reading .material-title-row { display: block; break-inside: avoid; break-after: avoid; margin-bottom: 5mm; padding-bottom: 3mm; }
+  .ransom-reading .material-title-row h2 { font-size: 23pt; }
+  .ransom-reading .sg-story { max-width: none; }
+}
+
+@media print {
+  main:has(.sg-vocabulary-test) > :not(.library-section),
+  .library-section:has(.sg-vocabulary-test) > :not(.sg-vocabulary-test) { display: none !important; }
+  .library-section:has(.sg-vocabulary-test) { padding: 0; }
+  .sg-vocabulary-test.full-material { position: static; padding: 0 !important; }
+  body .sg-vocabulary-test .vocab-test-sheet { height: auto; overflow: visible; }
+}
+
+@media print {
+  .full-material.ransom-class-material { position: static; padding: 0 !important; }
+  .ransom-class-material .material-title-row,
+  main:has(.ransom-class-material) > :not(.library-section),
+  .library-section:has(.ransom-class-material) > :not(.ransom-class-material) { display: none !important; }
+  .library-section:has(.ransom-class-material) { padding: 0; }
+}
+
+.irony-definitions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin: 16px 0; }
+.irony-definitions dt { color: var(--blue-dark); font-weight: bold; }
+.irony-definitions dd { margin: 4px 0 0; }
+.irony-scene h4 { font-size: 1.15rem; color: var(--blue-dark); margin: 18px 0 6px; }
+.irony-scene > p { margin: 4px 0; }
+.irony-scene blockquote { border-left: 3px solid #a8bdd1; margin: 8px 0; padding: 2px 0 2px 12px; font-family: Georgia, serif; }
+.ransom-irony-sheet .illustrated-question { display: flow-root; }
+.illustrated-question img { float: right; width: min(42%, 200px); height: auto; margin: 0 0 4px 14px; }
+.irony-teaching-note { margin-top: 16px; line-height: 1.5; }
+@media screen and (max-width: 600px) { .irony-definitions { grid-template-columns: 1fr; gap: 10px; } }
+@media print {
+  .ransom-irony-sheet .sg-sheet-title { font-size: 20pt; margin: 0 0 1mm; }
+  .ransom-irony-sheet .byline, .ransom-irony-sheet .details { margin: 1mm 0; }
+  .irony-definitions { margin: 3mm 0; gap: 5mm; font-size: 9pt; }
+  .irony-scene h4 { font-size: 12pt; margin: 3mm 0 1mm; break-after: avoid; }
+  .irony-scene blockquote { margin: 1mm 0; }
+  .ransom-irony-sheet .question { margin: 2mm 0; }
+  .ransom-irony-sheet .illustrated-question img { width: 36mm; margin: 0 0 0 4mm; }
+  .ransom-irony-sheet .question p { margin: 1mm 0; }
+  .ransom-irony-sheet .line { height: 5mm; }
+  .irony-teaching-note { margin: 3mm 0 0; font-size: 9pt; }
+}
+
+.ransom-story-sheet .story-question-group h4 { margin: 1.1em 0 .4em; color: var(--blue-dark); font-size: 1.15em; }
+.ransom-story-sheet ol { margin: 0; padding-inline-start: 1.7em; list-style: decimal; }
+.ransom-story-sheet li::marker { font-weight: bold; }
+@media print {
+  .ransom-story-sheet .sg-sheet-title { margin: 0 0 1mm; font-size: 21pt; }
+  .ransom-story-sheet .byline, .ransom-story-sheet .details { margin: 1mm 0 2mm; }
+  .ransom-story-sheet .story-question-group h4 { margin: 4mm 0 1mm; break-after: avoid; }
+  .ransom-story-sheet .question { margin: 2mm 0 0; }
+  .ransom-story-sheet .question p { margin: 1mm 0; }
+  .ransom-story-sheet .paragraph-direction { margin: 2mm 0; }
+  .ransom-story-sheet .line { height: 6mm; }
+}
