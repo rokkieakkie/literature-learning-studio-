@@ -1,5 +1,6 @@
 "use client";
 
+import { AfterTwentyYearsForeshadowingSheet, AfterTwentyYearsSituationalIronySheet } from "./after-twenty-years-irony-sheet";
 import { ShortStoryExerciseTabs, useExerciseSheet } from "./short-story-exercise-tabs";
 
 const sections = [
@@ -70,94 +71,14 @@ function ClassMaterialSheet({ withAnswers }: { withAnswers: boolean }) {
   </article>;
 }
 
-const scenes = [
-  {
-    title: "Under the drug store lights",
-    context: "Bob has waited twenty years and travelled a thousand miles to see Jimmy again. Then the tall man says:",
-    quotation: "“You’ve been under arrest for ten minutes, ‘Silky’ Bob.”",
-    questions: [
-      {
-        prompt: "What does Bob expect to happen at ten o’clock? What actually happens? Include who comes to meet him.",
-        answer: "Bob expects a happy reunion and a long talk with his old friend. Instead, Jimmy recognizes him as a wanted man and sends another officer to arrest him."
-      },
-      {
-        prompt: "Bob is proud that he kept his promise. How does keeping that promise lead to his arrest? Explain the situational irony.",
-        answer: "Because Bob kept the appointment, he stood in the doorway where Jimmy, a police officer, could see his face. His loyalty to the promise is exactly what gets him caught."
-      }
-    ]
-  },
-  {
-    title: "In the hardware store doorway",
-    context: "Early in the story, while Bob talks to the policeman, O. Henry writes:",
-    quotation: "“The man in the doorway struck a match and lit his cigar.”",
-    questions: [
-      {
-        prompt: "Read Jimmy’s note at the end again. Why does this small action turn out to be important?",
-        answer: "The match lights up Bob’s face. Jimmy says that is the moment he saw Bob was the man wanted in Chicago."
-      },
-      {
-        prompt: "Find one more clue in the first conversation that hints the policeman is Jimmy. Quote it and explain what it hints at.",
-        answer: "The policeman knows the restaurant was torn down “five years ago,” so he knows this street well, as Jimmy would. He also never tells Bob his own name."
-      }
-    ]
-  }
-];
-
-const transfer = [
-  {
-    prompt: "Dana hides her brother’s birthday present in the one closet he never opens. On his birthday, he opens that closet to hide a surprise gift for her. Which kind of irony is this? What detail proves it?",
-    answer: "Situational irony. Dana chooses the closet because her brother never opens it, but he opens it on the very day she wants it to stay secret."
-  },
-  {
-    prompt: "A story ends with a surprise snow day. Write two opening sentences that foreshadow the ending without giving it away.",
-    answer: "Sample: Mr. Kim told the class the test would happen “no matter what.” Outside, the sky had turned a strange, heavy gray, and the radio was talking about the weather again."
-  }
-];
-
-function IronyQuestion({ number, prompt, answer, withAnswers }: {
-  number: number;
-  prompt: string;
-  answer: string;
-  withAnswers: boolean;
-}) {
-  return <div className="question">
-    <p><strong>{number}.</strong> {prompt}</p>
-    {withAnswers ? <p className="answer-response"><mark className="answer"><strong>{answer}</strong></mark></p> :
-      <div aria-hidden="true"><div className="line" /><div className="line" /></div>}
-  </div>;
-}
-
-function IronySheet({ withAnswers }: { withAnswers: boolean }) {
-  return <article className="sg-sheet ransom-irony-sheet">
-    <h3 className="sg-sheet-title">Situational Irony &amp; Foreshadowing</h3>
-    <p className="byline">After Twenty Years · O. Henry · {withAnswers ? "Teacher Key" : "Student Worksheet"}</p>
-    {!withAnswers && <p className="details">Name: _________________________　 Date: __________________</p>}
-    <dl className="irony-definitions">
-      <div><dt>Situational irony</dt><dd>What actually happens reverses what we reasonably expect. Compare the expected outcome with the actual outcome.</dd></div>
-      <div><dt>Foreshadowing</dt><dd>Clues early in a story hint at what will happen later. They often make sense only when you reach the ending.</dd></div>
-    </dl>
-    {scenes.map((scene, index) => <section key={scene.title} className="irony-scene">
-      <h4>{scene.title}</h4>
-      <p>{scene.context}</p>
-      <blockquote>{scene.quotation}</blockquote>
-      {scene.questions.map((question, offset) => <IronyQuestion key={question.prompt} number={index * 2 + offset + 1} {...question} withAnswers={withAnswers} />)}
-    </section>)}
-    <section className="irony-scene">
-      <h4>Try it with two new scenes</h4>
-      {transfer.map((question, index) => <IronyQuestion key={question.prompt} number={index + 5} {...question} withAnswers={withAnswers} />)}
-    </section>
-    {withAnswers && <aside className="irony-teaching-note"><strong>Discussion</strong> After students finish, read the first conversation aloud a second time. Ask them to raise a hand at every line that sounds different now that they know the policeman is Jimmy.</aside>}
-  </article>;
-}
-
-export type AfterTwentyYearsLesson = "Class Material" | "Situational Irony & Foreshadowing";
+export type AfterTwentyYearsLesson = "Class Material" | "Foreshadowing" | "Situational Irony";
 
 export function AfterTwentyYearsClassMaterial({ lesson = "Class Material", onPrint }: {
   lesson?: AfterTwentyYearsLesson;
   onPrint: (sheet: "questions" | "answers") => void;
 }) {
   const { exerciseSheet, selectSheet } = useExerciseSheet(`After Twenty Years ${lesson}`);
-  const Sheet = lesson === "Class Material" ? ClassMaterialSheet : IronySheet;
+  const Sheet = lesson === "Class Material" ? ClassMaterialSheet : lesson === "Foreshadowing" ? AfterTwentyYearsForeshadowingSheet : AfterTwentyYearsSituationalIronySheet;
   return <section id="selected-material" className="full-material seventh-grade-material ransom-class-material" aria-label={`After Twenty Years · ${lesson}`}>
     <style media="print">{`@page { size: A4 portrait; margin: 16mm 17mm; }`}</style>
     <div className="material-title-row">

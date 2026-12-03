@@ -27,7 +27,7 @@ type Resource = {
   meta: string;
   level?: Level;
   contentKey?: string;
-  shortStoryMaterial?: "honest-mistake" | "after-twenty" | "after-twenty-class" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
+  shortStoryMaterial?: "honest-mistake" | "after-twenty" | "after-twenty-class" | "after-twenty-foreshadowing" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
   accent: string;
 };
 
@@ -103,7 +103,8 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Reading", title: "An Honest Mistake · Reading", detail: "Karie is one spelling test away from winning a dictionary.", meta: "Karen Meissner", contentKey: "An Honest Mistake Reading", accent: "blue", shortStoryMaterial: "honest-mistake" },
   { catalog: "Literature", subcategory: "Reading", title: "After Twenty Years · Reading", detail: "Bob keeps a twenty-year-old promise to meet his friend Jimmy in New York.", meta: "O. Henry", contentKey: "After Twenty Years Reading", accent: "coral", shortStoryMaterial: "after-twenty" },
   { catalog: "Literature", subcategory: "Class Material", title: "After Twenty Years · Class Material", detail: "Critical thinking, creative writing, and social issues.", meta: "Worksheet + answer key", contentKey: "After Twenty Years Class Material", accent: "gold", shortStoryMaterial: "after-twenty-class" },
-  { catalog: "Literature", subcategory: "Class Material", title: "After Twenty Years · Situational Irony & Foreshadowing", detail: "Compare the reunion Bob expects with what happens, and find the clues that point to Jimmy.", meta: "Student worksheet + teacher key", contentKey: "After Twenty Years Situational Irony & Foreshadowing", accent: "blue", shortStoryMaterial: "after-twenty-irony" },
+  { catalog: "Literature", subcategory: "Class Material", title: "After Twenty Years · Foreshadowing", detail: "Learn what foreshadowing is, then hunt for the clues that point to Jimmy.", meta: "Student worksheet + teacher key", contentKey: "After Twenty Years Foreshadowing", accent: "blue", shortStoryMaterial: "after-twenty-foreshadowing" },
+  { catalog: "Literature", subcategory: "Class Material", title: "After Twenty Years · Situational Irony", detail: "Compare the reunion Bob expects with what actually happens.", meta: "Student worksheet + teacher key", contentKey: "After Twenty Years Situational Irony", accent: "blue", shortStoryMaterial: "after-twenty-irony" },
   { catalog: "Literature", subcategory: "Vocabulary", title: "After Twenty Years · Vocabulary", detail: "Ten story words, Korean meanings, English definitions, and sentence writing.", meta: "10 words + sentence practice", contentKey: "After Twenty Years Vocabulary", accent: "coral", shortStoryMaterial: "after-twenty-vocabulary" },
   { catalog: "Literature", subcategory: "Vocabulary Test", title: "After Twenty Years · Vocabulary Test", detail: "Write definitions and sentences, then explain what Bob does not realize about the policeman.", meta: "Printable student test", contentKey: "After Twenty Years Vocabulary Test", accent: "coral", shortStoryMaterial: "after-twenty-vocabulary-test" },
   { catalog: "Literature", subcategory: "Reading", title: "The Ransom of Red Chief · Reading", detail: "Sam and Bill kidnap a boy who thinks the whole thing is a game.", meta: "O. Henry", contentKey: "The Ransom of Red Chief Reading", accent: "gold", shortStoryMaterial: "red-chief" },
@@ -4957,9 +4958,9 @@ export default function Home() {
         {visibleResources.length > 0 && previewResource.shortStoryMaterial === "honest-mistake" && <HonestMistakeReading />}
         {visibleResources.length > 0 && previewResource.shortStoryMaterial === "red-chief" && <RansomReading onPrint={() => printCurrentPage()} />}
         {visibleResources.length > 0 && previewResource.shortStoryMaterial === "after-twenty" && <AfterTwentyYearsReading onPrint={() => printCurrentPage()} />}
-        {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "after-twenty-class" || previewResource.shortStoryMaterial === "after-twenty-irony") && <AfterTwentyYearsClassMaterial
+        {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "after-twenty-class" || previewResource.shortStoryMaterial === "after-twenty-foreshadowing" || previewResource.shortStoryMaterial === "after-twenty-irony") && <AfterTwentyYearsClassMaterial
           key={previewResource.contentKey}
-          lesson={previewResource.shortStoryMaterial === "after-twenty-irony" ? "Situational Irony & Foreshadowing" : "Class Material"}
+          lesson={previewResource.shortStoryMaterial === "after-twenty-foreshadowing" ? "Foreshadowing" : previewResource.shortStoryMaterial === "after-twenty-irony" ? "Situational Irony" : "Class Material"}
           onPrint={(value) => printCurrentPage({ key: "printSeventhGrade", value })} />}
         {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "after-twenty-vocabulary" || previewResource.shortStoryMaterial === "after-twenty-vocabulary-test") && <AfterTwentyYearsVocabulary
           kind={previewResource.shortStoryMaterial === "after-twenty-vocabulary-test" ? "Vocabulary Test" : "Vocabulary"}
