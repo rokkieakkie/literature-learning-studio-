@@ -73,7 +73,8 @@ export function AfterTwentyYearsForeshadowingSheet({ withAnswers }: { withAnswer
 
       <h4>Clue bank</h4>
       <p>{withAnswers ? "Clues 2 and 6 are the strongest; make sure every student sees them." : "Here are nine clues from the story. For each one, write what it hints at."}</p>
-      <table>
+      <table className="clue-bank-table">
+        <colgroup><col style={{ width: "6%" }} /><col style={{ width: "40%" }} /><col style={{ width: "54%" }} /></colgroup>
         <thead><tr><th>#</th><th>Clue from the story</th><th>What it hints at</th></tr></thead>
         <tbody>
           {clues.map(({ clue, hint }, index) => <tr key={clue}>

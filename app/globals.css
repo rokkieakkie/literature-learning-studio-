@@ -585,56 +585,13 @@ footer { padding: 35px 5vw; display: flex; justify-content: space-between; gap: 
   body[data-print-literature-vocab="test"] .chapter16-vocab .vocab-test-sheet { height: auto; min-height: 0; overflow: visible; }
 }
 
-.lemonade-print-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 24px; }
-.lemonade-print-buttons button { padding: 11px 16px; border: 0; border-radius: 10px; color: white; background: var(--blue); cursor: pointer; font: inherit; }
-.lemonade-print-buttons button:last-child { background: #315a86; }
-.lemonade-character-chart { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 14px; line-height: 1.5; table-layout: fixed; }
-.lemonade-character-chart th, .lemonade-character-chart td { padding: 9px 10px; border: 1px solid #b9cce3; vertical-align: top; overflow-wrap: anywhere; }
-.lemonade-character-chart thead { color: white; background: var(--blue-dark); }
-.lemonade-character-chart th:first-child { width: 16%; }
-.lemonade-character-chart th:nth-child(2) { width: 29%; }
-.lemonade-chart-blank { height: 28px; }
-.lemonade-answers { background: #eef5ff; }
-.lemonade-questions > li { padding: 10px 0; }
-.lemonade-questions .writing-lines { min-height: 46px; }
-.lemonade-writing .writing-lines { min-height: 80px; }
-.lemonade-homework-options { list-style: none; padding: 0; }
-.lemonade-homework-options li { padding: 12px; margin: 10px 0; border: 1px solid #b9cce3; border-radius: 8px; }
-.lemonade-homework-options p { margin: 4px 0 0; }
-.lemonade-level-prompts { padding-left: 22px; line-height: 1.6; }
 .lemonade-source-plan h4 { font-size: 16px; margin: 24px 0 8px; color: var(--blue-dark); }
 .lemonade-source-plan p { margin: 5px 0; }
 .lemonade-source-link { margin-top: 24px; font-size: 14px; }
 @media print {
-  .lemonade-print-buttons, .lemonade-source-link { display: none !important; }
-  body[data-print-lemonade="student"] .lemonade-answers,
-  body[data-print-lemonade="answers"] .lemonade-student { display: none !important; }
-  body[data-print-lemonade="answers"] .lemonade-answers { break-before: auto !important; page-break-before: auto !important; }
-  .lemonade-import-material .material-title-row { margin: 0 0 3mm; padding-bottom: 2mm; }
-  .lemonade-import-material .material-title-row h2 { font-size: 18pt; }
-  .lemonade-import-material .lemonade-page-label { font-size: 11pt; margin: 0 0 2mm; }
-  .lemonade-import-material .student-info { font-size: 9pt; margin-bottom: 2mm; }
-  .lemonade-import-material .instructions { margin: 0 0 2mm; padding: 2mm; font-size: 9pt; line-height: 1.25; }
-  .lemonade-import-material .lemonade-student { font-size: 9.5pt; line-height: 1.3; }
-  .lemonade-import-material .lemonade-student > h3 { margin: 3mm 0 1.5mm; font-size: 11pt; }
-  .lemonade-import-material .lemonade-student p { margin: 1.5mm 0; }
-  .lemonade-character-chart { font-size: 8.5pt; line-height: 1.3; margin: 2mm 0; }
-  .lemonade-character-chart th, .lemonade-character-chart td { padding: 1.5mm; }
-  .lemonade-character-chart tr { break-inside: avoid; }
-  .lemonade-character-chart thead { display: table-header-group; color: black; background: white; }
-  .lemonade-chart-blank { height: 6mm; }
-  .lemonade-questions > li { padding: 1.5mm 0; break-inside: avoid; }
-  .lemonade-import-material .lemonade-questions .writing-lines { min-height: 6mm; margin-top: 1mm; }
-  .lemonade-import-material .lemonade-writing .writing-lines { min-height: 14mm; }
-  .lemonade-import-material .lemonade-student > .writing-lines { min-height: 10mm; margin-top: 1mm; }
-  .lemonade-homework-options { margin: 1mm 0; }
-  .lemonade-homework-options li { padding: 1.5mm; margin: 1mm 0; break-inside: avoid; }
-  .lemonade-level-prompts { margin: 1mm 0; }
-  .lemonade-import-material .lemonade-answers { min-height: 0; margin: 0; padding: 4mm 0; background: white; }
-  .lemonade-import-material .teacher-key h2 { font-size: 18pt; margin: 0 0 3mm; }
-  .lemonade-import-material .teacher-key h3 { font-size: 11pt; margin: 3mm 0 2mm; }
-  .lemonade-import-material .teacher-key p, .lemonade-import-material .teacher-key li { font-size: 9pt; line-height: 1.3; }
-  .lemonade-import-material .chapter12-homework-pairs li { margin-bottom: 2mm; }
+  .lemonade-source-link { display: none !important; }
+  body[data-print-lemonade="answers"] #sg-panel-questions,
+  body[data-print-lemonade="student"] #sg-panel-answers { display: none !important; }
   .lemonade-source-plan h4 { font-size: 11pt; margin: 4mm 0 2mm; break-after: avoid; }
   .lemonade-source-plan p { margin: 1mm 0; }
 }

@@ -1,4 +1,148 @@
 {
+  "1": {
+    "chapter": 1,
+    "title": "Slump",
+    "focus": "Character Analysis",
+    "sourceUrl": "",
+    "characters": [
+      {
+        "name": "Evan",
+        "trait": "social / good with people",
+        "evidence": "He understands social situations well, which shows that he has strong interpersonal skills."
+      },
+      {
+        "name": "Evan",
+        "trait": "competitive",
+        "evidence": "He reacts strongly to Jessie moving ahead academically, showing that he does not want to feel inferior to her."
+      },
+      {
+        "name": "Evan",
+        "trait": "embarrassed / insecure",
+        "evidence": "He is uncomfortable about Jessie being placed in his grade, suggesting that he worries about being compared with his younger sister."
+      },
+      {
+        "name": "Jessie",
+        "trait": "intelligent",
+        "evidence": "She is academically advanced and skips a grade, showing that she learns quickly and performs very well in school."
+      },
+      {
+        "name": "Jessie",
+        "trait": "logical",
+        "evidence": "She tends to think about situations rationally, showing that she focuses more on facts than emotions."
+      },
+      {
+        "name": "Jessie",
+        "trait": "less aware of social feelings",
+        "evidence": "She does not fully understand why Evan is upset, suggesting that she sometimes has difficulty understanding other people's emotions."
+      }
+    ],
+    "questions": [
+      "Who are the two main characters introduced in Chapter 1?",
+      "What is the relationship between Evan and Jessie?",
+      "What important change involving school has happened?",
+      "How does Evan react to this change?",
+      "Why might Evan feel differently about Jessie at home and at school?",
+      "Why can Jessie’s intelligence create a problem between them?",
+      "Is Evan’s anger really about Jessie, or is something deeper bothering him?",
+      "What does Chapter 1 suggest about Evan’s confidence?"
+    ],
+    "homeworkQuestionCount": 4,
+    "writing": [
+      "How does Evan feel about Jessie in Chapter 1? Give one reason.",
+      "Imagine you are Evan. Write 5–7 sentences explaining how you feel about Jessie."
+    ],
+    "homework": [],
+    "discussion": "",
+    "levels": [],
+    "plot": [
+      "Evan hides in the basement after learning that his academically talented younger sister, Jessie, has skipped a grade and will join his fourth-grade class. He feels embarrassed and threatened, while logical Jessie struggles to understand his anger. Her success makes Evan insecure and creates tension between them."
+    ],
+    "teacherPlan": [
+      {
+        "heading": true,
+        "text": "Main Focus"
+      },
+      {
+        "heading": false,
+        "text": "Character relationships, conflict, feelings, and inference."
+      },
+      {
+        "heading": true,
+        "text": "Warm-up"
+      },
+      {
+        "heading": false,
+        "text": "Do brothers and sisters always get along?"
+      },
+      {
+        "heading": false,
+        "text": "What kinds of things can siblings become competitive about?"
+      },
+      {
+        "heading": false,
+        "text": "Can you love someone but still be angry with that person?"
+      },
+      {
+        "heading": true,
+        "text": "While-reading Questions"
+      },
+      {
+        "heading": false,
+        "text": "1. What is Evan doing at the beginning, and what mood is he in?"
+      },
+      {
+        "heading": false,
+        "text": "2. Who is Jessie, and how are the siblings different?"
+      },
+      {
+        "heading": false,
+        "text": "3. What school change affects their relationship?"
+      },
+      {
+        "heading": false,
+        "text": "4. Why is Evan uncomfortable about Jessie?"
+      },
+      {
+        "heading": false,
+        "text": "5. What conflict seems to be developing?"
+      },
+      {
+        "heading": true,
+        "text": "Teaching Point"
+      },
+      {
+        "heading": false,
+        "text": "Compare academic intelligence with social and interpersonal intelligence. Jessie is academically advanced, while Evan may understand social situations and feelings more easily."
+      },
+      {
+        "heading": true,
+        "text": "Discussion"
+      },
+      {
+        "heading": false,
+        "text": "Can someone’s success make another person feel like a failure? Discuss both sides using the siblings’ relationship as evidence."
+      }
+    ],
+    "answers": {
+      "comprehension": [
+        "Evan Treski and Jessie Treski.",
+        "Evan is Jessie’s older brother.",
+        "Jessie is skipping a grade. When school starts, she will be in Evan’s fourth-grade class.",
+        "He feels embarrassed and pulls away from Jessie. He hides in the basement and wants to be left alone.",
+        "At home Jessie is his little sister. At school he imagines his classmates watching her answer a question he finds hard. That possibility makes him feel exposed.",
+        "Jessie learns schoolwork quickly. Evan worries that having her in his class will make everyone compare them.",
+        "Evan takes his anger out on Jessie, but she did not choose their class placement. He is worried about what the other children will think of him.",
+        "He seems unsure of himself at school. Even before class begins, he imagines people judging him beside his younger sister."
+      ],
+      "writing": [
+        "Evan is upset with Jessie because he imagines his classmates comparing him with her. He pulls away instead of explaining what frightens him.",
+        "I liked knowing that fourth grade was going to be my year. Now my little sister will be sitting in the same classroom. What if she knows an answer before I even understand the question? I know she didn’t pick our classes. I wish I could tell her why I feel so embarrassed."
+      ],
+      "homework": [],
+      "discussion": "",
+      "levels": []
+    }
+  },
   "2": {
     "chapter": 2,
     "title": "Breakup",
@@ -1986,6 +2130,142 @@
         "Evan is persistent. He changes his approach when a calculation is difficult. Trying another method helps him succeed.",
         "A good idea can address one problem while overlooking another. A seller might find willing buyers but miss a permission requirement. Planning should cover both customers and operating conditions. The setback shows why checking assumptions matters.",
         "Competition both strengthens and limits Evan. Solving the division problem gives him confidence because he finds a method that works for him. Yet the five-dollar payment brings little satisfaction when he compares it with his goal. These moments suggest that achievement and happiness are different. A useful goal should encourage effort without making every smaller success seem worthless."
+      ]
+    }
+  },
+  "8": {
+    "chapter": 8,
+    "title": "Going Global",
+    "focus": "Character Analysis · Who Takes the Next Step?",
+    "sourceUrl": "",
+    "characters": [
+      {
+        "name": "Jessie (before the calls)",
+        "trait": "Inventive but unsure of herself",
+        "evidence": "She can plan how several stands will work, yet she hands Megan the directory. She worries that the older girls will turn her down."
+      },
+      {
+        "name": "Megan",
+        "trait": "Attentive and encouraging",
+        "evidence": "When Jessie admits she is afraid of starting fourth grade, Megan writes down what she likes about her friend. She gives Jessie something she can keep and read again."
+      },
+      {
+        "name": "Jessie (after the card)",
+        "trait": "Willing to take a risk",
+        "evidence": "Jessie offers to make half the calls herself. Now she is willing to ask the other girls directly."
+      }
+    ],
+    "questions": [
+      "Friday’s stand had a long line. Why does Jessie still want to change the way she and Megan sell lemonade?",
+      "When Evan says he plans to take the day off, what does Jessie suspect? What does she actually know?",
+      "Who does Jessie first want to make the phone calls? Explain what worries her about calling the girls herself.",
+      "What does Megan put on the index card? Which decision does Jessie make right after she reads it?",
+      "What do Jessie and Megan provide, and what do the girls at the thirteen stands do? How does spreading out help them sell?",
+      "At the end, Jessie is holding $208. Where did each half come from, and what did Megan ask Jessie to do with her share?"
+    ],
+    "writing": [
+      "Retell the chapter in 5–6 sentences. Begin with Friday’s problem, connect the card to the calls, and end with Megan’s decision about her money. Use your own words.",
+      "Jessie saves both an index card and a store receipt in her lock box. In 3–4 sentences, explain what each piece of paper helps her remember. What do they tell you about Jessie when you consider them together?"
+    ],
+    "homework": [
+      {
+        "title": "Option A · Two views of the same moment",
+        "prompt": "Write two short diary entries about the handover of the money, one as Megan and one as Jessie. Give each girl 2–3 sentences. Include one thought Jessie keeps from Megan."
+      },
+      {
+        "title": "Option B · The missing link",
+        "prompt": "A reader says, “Jessie needed more stands, so she made some calls.” In a short paragraph, explain the moment this reader skipped and why it matters to the plot."
+      },
+      {
+        "title": "Option C · Follow the money",
+        "prompt": "Make a three-row table for Jessie. Label her share collected from the stands, her share of supply costs, and her profit for Saturday. Then explain why she holds $208 by the end."
+      }
+    ],
+    "discussion": "Is it fair for Jessie to count all the money in her hands toward the contest? Explain what Jessie wants and what Megan believes she is agreeing to.",
+    "levels": [
+      "Basic · In 2–3 sentences, tell what Jessie is afraid to do and what she does after she reads Megan’s card.",
+      "Intermediate · In 4–5 sentences, explain how a private moment between two friends helps thirteen stands open. Use two details from the chapter.",
+      "Higher level · What does the reader understand about the $208 that Megan does not? In one paragraph, explain how this difference changes the meaning of the ending."
+    ],
+    "plot": [
+      "On Saturday, Jessie wakes up worn out from painting faces and doing other extras at Friday’s stand. Evan is taking the day off, which makes her wonder how much he has earned. She has an idea for reaching more customers, but it means asking girls she hardly knows to help.",
+      "Jessie wants Megan to make all the calls. When Jessie admits how much she worries about fitting into fourth grade, Megan writes her a card telling her why she values their friendship. Jessie puts it in her lock box and offers to make half the calls.",
+      "Thirteen girls agree to run stands. Jessie and Megan buy supplies and deliver them by bike. When they return to Salley’s house, the stand is gone. Jessie thinks there is a problem until Salley explains that she has sold every cup. The other stands sell out too.",
+      "Jessie and Megan collect $104 apiece. Megan gives Jessie her share for the Animal Rescue League and asks her to put both names on the donation. Jessie looks at the combined $208 and feels sure she can beat Evan. Megan still knows nothing about the contest."
+    ],
+    "teacherPlan": [
+      {
+        "heading": true,
+        "text": "1. Open with a puzzle · 3 minutes"
+      },
+      {
+        "heading": false,
+        "text": "Ask, “If customers were lining up, why change the stand?” Invite students to name one job the girls did for each customer on Friday. Use their examples to explain why a long line could wear the girls out."
+      },
+      {
+        "heading": true,
+        "text": "2. Read the card scene twice · 8 minutes"
+      },
+      {
+        "heading": false,
+        "text": "Pause when Jessie hands over the directory. Have one student voice Jessie’s worry and another explain what Megan learns by listening. After the card, ask who volunteers to make the calls. Use the two decisions to complete the character chart."
+      },
+      {
+        "heading": true,
+        "text": "3. Rebuild the plot · 6 minutes"
+      },
+      {
+        "heading": false,
+        "text": "Give pairs four cues out of order on the board: thirteen stands, a long line, two shares of money, an index card. Ask them to put the cues in order, then retell the chapter aloud. After each event, ask what it makes possible next."
+      },
+      {
+        "heading": true,
+        "text": "4. Check the money · 5 minutes"
+      },
+      {
+        "heading": false,
+        "text": "Draw two columns labelled Jessie and Megan. Each girl puts $40 into supplies and later collects $104 from the stands. Each gains $64 that day. Have students move Megan’s $104 into Jessie’s hands and label its destination, the Animal Rescue League. Ask whether that handover changes what Jessie earned."
+      },
+      {
+        "heading": true,
+        "text": "5. Discuss and write · 8 minutes"
+      },
+      {
+        "heading": false,
+        "text": "Invite students to finish two sentences aloud: “Megan thinks she is helping …” and “Jessie also thinks …”. For a written response, look for an accurate detail, a clear account of who knows what, and an explanation of why it matters."
+      },
+      {
+        "heading": true,
+        "text": "Homework feedback"
+      },
+      {
+        "heading": false,
+        "text": "For the retelling, look for a cause between events. For the lock-box response, ask what a receipt can tell Jessie about the day and what only Megan’s card can tell her. Use the Homework answer page for sample responses to both prompts and all three choices."
+      }
+    ],
+    "answers": {
+      "comprehension": [
+        "Each extra service takes time. A crowd means more braids, face painting, and nail polish for the two girls to do during an eight-hour day. Jessie wants a way to reach more buyers than she and Megan can serve alone.",
+        "She suspects Evan may already have reached $100. All he has told her is that he will take it easy that day. She has yet to see his total.",
+        "Jessie wants Megan to make all the calls. She thinks the girls like Megan and worries that, as a younger student about to join their class, she might be left out.",
+        "Megan writes that she values Jessie’s ideas and enjoys having her as a friend. Jessie offers to call half the girls herself. Her offer shows that the card has given her the courage to try.",
+        "Jessie and Megan supply the mix and cups and help set up. The girls sell to customers near their own homes and keep a share of the takings. Thirteen sellers can reach different neighborhoods at the same time.",
+        "Each partner receives $104 from the stands. Megan hands over her $104 so Jessie can donate it to the Animal Rescue League in both their names. Jessie is holding both shares."
+      ],
+      "writing": [
+        "By Saturday morning, Jessie is exhausted from all the extras at Friday’s stand. She thinks of opening stands in several neighborhoods, but she is afraid to phone the girls. Megan writes her a kind card, and Jessie offers to make half the calls. Soon thirteen girls are selling lemonade, and Jessie and Megan collect $104 each. Megan gives Jessie her share for the animal charity. The $208 makes Jessie feel certain she can win the contest.",
+        "The receipt lets Jessie check every dollar she and Megan spent on supplies. The index card lets her reread a friend’s kind words when she doubts herself. Saving them together shows how much she values both getting her figures right and knowing where she stands with a friend."
+      ],
+      "homework": [
+        "Megan’s diary — Jessie wants to help the animals, and I can help too. I asked her to put my name beside hers. Jessie’s diary — When Megan pushed her share across to me, I counted $208. I kept thinking about Evan, even though Megan had given me the money for the animals.",
+        "At first Jessie tries to give Megan every call because she is afraid the girls will reject her. Megan hears the worry behind the request and writes a card about their friendship. Jessie then volunteers to phone half the girls. Skipping the card leaves out the reason Jessie steps forward.",
+        "Share collected | $104. Share of supply costs | $40. Saturday profit | $64. Megan gives Jessie her own $104 for their joint donation. That puts $208 in Jessie’s hands, including the money Megan earned."
+      ],
+      "discussion": "One reading is that Jessie can take pride in organizing a business that brought in both shares. Another is that each girl earned her own $104, and Megan handed hers over for a particular purpose. Ask students to decide what deserves credit in a contest over earnings and to support their view with Megan’s request.",
+      "levels": [
+        "Jessie worries that the other girls might turn her down, so she wants Megan to call them. After reading the card, she offers to make half the calls herself.",
+        "Jessie can picture a stand in each neighborhood, but she is scared to ask the girls for help. Megan writes down what she likes about Jessie. Jessie trusts her friend enough to take on half the calls. Together they find thirteen girls willing to sell lemonade.",
+        "Megan thinks that handing over her money lets both friends support the animals. The reader has also heard Jessie wonder whether her own $104 will beat Evan. When the second share lands in her hands, Jessie suddenly feels sure of victory. That makes the ending uneasy for me. The very thing Jessie takes as proof she will win is money a friend has trusted her to give away."
       ]
     }
   }
