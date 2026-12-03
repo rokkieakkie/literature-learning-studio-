@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Literature Learning Studio",
+  title: "Literature Learning Studio · Sync 6F21",
   description: "Printable literature class materials with separate student sheets and teacher resources.",
   icons: {
     icon: "/favicon.svg",
