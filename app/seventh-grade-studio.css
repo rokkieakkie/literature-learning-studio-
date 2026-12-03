@@ -169,3 +169,6 @@
   .ransom-story-sheet .paragraph-direction { margin: 2mm 0; }
   .ransom-story-sheet .line { height: 6mm; }
 }
+
+.after-twenty-irony-sheet .clue-bank-table { width: 100%; table-layout: fixed; }
+.after-twenty-irony-sheet .clue-bank-table td { height: 16mm; vertical-align: top; }

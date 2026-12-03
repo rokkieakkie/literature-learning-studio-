@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import lemonadeChapters from "./lemonade-chapters.json";
+import { LemonadeWorksheet, type WorksheetKind } from "./lemonade-worksheet";
 import { RansomVocabulary } from "./ransom-vocabulary";
 import { RansomClassMaterial } from "./ransom-class-material";
 import { RansomReading } from "./ransom-reading";
@@ -138,6 +139,9 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 7 Class Material", detail: "Confidence, location, pricing, and responding to setbacks", meta: "Student page + answer page", contentKey: "Lemonade Ch7 Class Material", accent: "gold" },
   { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 7 Homework", detail: "Chapter questions, short writing, and three homework choices", meta: "Student page + answer page", contentKey: "Lemonade Ch7 Homework", accent: "green" },
   { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 7 Teacher Materials", detail: "Plot support, teaching plan, completed chart, and suggested answers", meta: "Teacher resources", contentKey: "Lemonade Ch7 Teacher Materials", accent: "purple" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 8 Class Material", detail: "Going Global · Plot, friendship, and the decision to make the calls", meta: "Student page + answer page", contentKey: "Lemonade Ch8 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 8 Homework", detail: "Going Global · Plot retelling, the lock box, and three homework choices", meta: "Student page + answer page", contentKey: "Lemonade Ch8 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 8 Teacher Materials", detail: "Going Global · Plot summary, teaching sequence, and suggested answers", meta: "Teacher resources", contentKey: "Lemonade Ch8 Teacher Materials", accent: "purple" },
 
   { catalog: "TOEFL", subcategory: "Vocabulary", title: "TOEFL Vocabulary · Basic", detail: "Essential academic words with simple definitions and Korean meanings", meta: "20 words", level: "Basic", accent: "blue" },
   { catalog: "TOEFL", subcategory: "Vocabulary", title: "TOEFL Vocabulary · Intermediate", detail: "Academic words with definitions, Korean meanings, and guided practice", meta: "25 words", level: "Intermediate", accent: "blue" },
@@ -4606,126 +4610,6 @@ function WestingVocabularyMaterial({ chapter }: { chapter: WestingVocabularyChap
   );
 }
 
-type ImportedLemonadeChapter = keyof typeof lemonadeChapters;
-
-function printLemonade(section: "student" | "answers" | "all") {
-  printCurrentPage(section === "all" ? undefined : { key: "printLemonade", value: section });
-}
-
-function LemonadeAnswerPairs({ questions, answers }: { questions: readonly string[]; answers: readonly string[] }) {
-  return <ol className="chapter12-homework-pairs">{questions.map((question, i) => <li key={question}><strong>{question}</strong><span>{answers[i]}</span></li>)}</ol>;
-}
-
-function ImportedLemonadeMaterial({ chapter, kind }: { chapter: ImportedLemonadeChapter; kind: string }) {
-  const material = lemonadeChapters[chapter];
-  const isClass = kind === "Class Material";
-  const isHomework = kind === "Homework";
-  const isTeacher = kind === "Teacher Materials";
-  const label = `THE LEMONADE WAR · CHAPTER ${chapter} · ${material.title.toUpperCase()}`;
-  return <section className={`full-material lemonade-import-material ${isHomework ? "chapter10-homework-material" : ""}`} id="selected-material">
-    <div className="material-title-row"><div><span>{label}</span><h2>{kind}</h2></div><button onClick={() => printLemonade("all")}>{isTeacher ? "Print Teacher Materials" : "Print All Pages"}</button></div>
-    {!isTeacher && <div className="lemonade-print-buttons"><button onClick={() => printLemonade("student")}>Print Student Page</button><button onClick={() => printLemonade("answers")}>Print Answer Page</button></div>}
-    {isTeacher ? <section className="teacher-key lemonade-teacher-materials">
-      <>
-          <h3>1. {material.focus}</h3><p>Complete the chart. Separate the character's actions from what those actions suggest.</p>
-          <table className="lemonade-character-chart"><thead><tr><th>Character</th><th>Characteristic / Trait</th><th>Evidence / What It Shows</th></tr></thead><tbody>{material.characters.map((row,i) => <tr key={i}><th scope="row">{row.name}</th><td>{row.trait}</td><td>{row.evidence}</td></tr>)}</tbody></table>
-          <h3>2. Key Comprehension &amp; Inference Questions</h3><LemonadeAnswerPairs questions={material.questions} answers={material.answers.comprehension} />
-          <h3>3. Discussion</h3><p><strong>{material.discussion}</strong></p><p className="teacher-inline-answer">{material.answers.discussion}</p>
-          <h3>Short Writing · Choose Your Level</h3><LemonadeAnswerPairs questions={material.levels} answers={material.answers.levels} />
-      </>
-      <h3>Additional Plot Support</h3>{material.plot.map(p => <p key={p}>{p}</p>)}
-      <h3>Original Teaching Notes &amp; Activities</h3>
-      <div className="lemonade-source-plan">{material.teacherPlan.map((p,i) => p.heading ? <h4 key={i}>{p.text}</h4> : <p key={i}>{p.text}</p>)}</div>
-    </section> : <>
-      <section className={`lemonade-student ${isClass ? "chapter11-class-sheet" : "chapter10-student-page"}`}>
-        <h3 className="lemonade-page-label">Chapter {chapter} · {material.title} · {kind}</h3>
-        <div className="student-info"><span>Name: ________________________</span><span>Date: ________________</span></div>
-        <p className="instructions">Use details from Chapter {chapter}. Write your own answers in complete sentences.</p>
-        {isClass && <>
-          <h3>1. {material.focus}</h3>
-          <p>Complete the chart. Separate the character's actions from what those actions suggest.</p>
-          <table className="lemonade-character-chart"><thead><tr><th>Character</th><th>Characteristic / Trait</th><th>Evidence / What It Shows</th></tr></thead><tbody>{material.characters.map((row,i) => <tr key={i}><th scope="row">{row.name}</th><td className="lemonade-chart-blank" /><td className="lemonade-chart-blank" /></tr>)}</tbody></table>
-          <h3>2. Key Comprehension &amp; Inference Questions</h3>
-          <ol className="question-list short-list lemonade-questions">{material.questions.map((q,i) => <li key={q}><strong>{i+1}. {q}</strong><div className="writing-lines" /></li>)}</ol>
-          <h3>3. Discussion</h3><p>{material.discussion}</p><div className="writing-lines" />
-          <h3>Short Writing · Choose Your Level</h3><ol className="lemonade-level-prompts">{material.levels.map(q => <li key={q}>{q}</li>)}</ol><div className="writing-lines" />
-        </>}
-        {isHomework && <>
-          <h3>Part A · Key Comprehension &amp; Inference Questions</h3><ol className="question-list short-list lemonade-questions">{material.questions.map((q,i) => <li key={q}><strong>{i+1}. {q}</strong><div className="writing-lines" /></li>)}</ol>
-          <h3>Part B · Short Writing</h3><ol className="question-list short-list lemonade-questions lemonade-writing">{material.writing.map((q,i) => <li key={q}><strong>{i+1}. {q}</strong><div className="writing-lines" /></li>)}</ol>
-          <h3>Part C · Homework Choice</h3><p>Choose one original homework option.</p><ol className="lemonade-homework-options">{material.homework.map(item => <li key={item.title}><strong>{item.title}</strong><p>{item.prompt}</p></li>)}</ol><div className="writing-lines" />
-        </>}
-      </section>
-      <section className="lemonade-answers chapter11-answer-sheet teacher-key">
-        <span>ANSWER PAGE · {label}</span><h2>{kind} · Answers</h2>
-        {isClass && <>
-          <h3>1. {material.focus}</h3><p>Complete the chart. Separate the character's actions from what those actions suggest.</p>
-          <table className="lemonade-character-chart"><thead><tr><th>Character</th><th>Characteristic / Trait</th><th>Evidence / What It Shows</th></tr></thead><tbody>{material.characters.map((row,i) => <tr key={i}><th scope="row">{row.name}</th><td>{row.trait}</td><td>{row.evidence}</td></tr>)}</tbody></table>
-          <h3>2. Key Comprehension &amp; Inference Questions</h3><LemonadeAnswerPairs questions={material.questions} answers={material.answers.comprehension} />
-          <h3>3. Discussion</h3><p><strong>{material.discussion}</strong></p><p className="teacher-inline-answer">{material.answers.discussion}</p>
-          <h3>Short Writing · Choose Your Level</h3><LemonadeAnswerPairs questions={material.levels} answers={material.answers.levels} />
-        </>}
-        {isHomework && <>
-          <h3>Part A · Suggested Answers</h3><LemonadeAnswerPairs questions={material.questions} answers={material.answers.comprehension} />
-          <h3>Part B · Sample Answers</h3><LemonadeAnswerPairs questions={material.writing} answers={material.answers.writing} />
-          <h3>Part C · Suggested Responses</h3><LemonadeAnswerPairs questions={material.homework.map(h => `${h.title}: ${h.prompt}`)} answers={material.answers.homework} />
-        </>}
-      </section>
-    </>}
-    {material.sourceUrl && <p className="lemonade-source-link"><a href={material.sourceUrl} target="_blank" rel="noreferrer">Original Google Doc · Chapter {chapter}</a></p>}
-  </section>;
-}
-
-function LemonadeChapter1Material({ kind }: { kind: string }) {
-  const section = kind.replace("Lemonade Ch1 ", "");
-  return (
-    <section className="full-material" id="selected-material">
-      <div className="material-title-row"><div><span>THE LEMONADE WAR · CHAPTER 1</span><h2>{section}</h2></div><button onClick={() => printCurrentPage()}>Print this material</button></div>
-      {section === "Class Material" && <>
-        <h3>Character Analysis</h3>
-        <p className="instructions">Complete the chart using details from Chapter 1. Separate what the character does (evidence) from what it shows (inference).</p>
-        <div className="vocab-table">
-          <div className="vocab-head"><span>Character</span><span>Characteristic / Trait</span><span>Evidence / What It Shows</span></div>
-          {["Evan", "Evan", "Evan", "Jessie", "Jessie", "Jessie"].map((name, index) => <div className="vocab-row" key={`${name}-${index}`}><b>{name}</b><span>________________________</span><span>____________________________________________</span></div>)}
-        </div>
-        <h3>Comprehension &amp; Inference Questions</h3>
-        <ol className="question-list short-list">
-          <li>Who are the two main characters introduced in Chapter 1?</li>
-          <li>What is the relationship between Evan and Jessie?</li>
-          <li>What important change involving school has happened?</li>
-          <li>How does Evan react to this change?</li>
-          <li>Why might Evan feel differently about Jessie at home and at school?</li>
-          <li>Why can Jessie’s intelligence create a problem between them?</li>
-          <li>Is Evan’s anger really about Jessie, or is something deeper bothering him?</li>
-          <li>What does Chapter 1 suggest about Evan’s confidence?</li>
-        </ol>
-      </>}
-      {section === "Homework" && <>
-        <h3>Comprehension</h3>
-        <ol className="question-list short-list">
-          <li>Who are the two main characters introduced in Chapter 1?<div className="writing-lines" /></li>
-          <li>What is the relationship between Evan and Jessie?<div className="writing-lines" /></li>
-          <li>What important change involving school has happened?<div className="writing-lines" /></li>
-          <li>How does Evan react to this change?<div className="writing-lines" /></li>
-        </ol>
-        <h3>Short Writing</h3>
-        <ol className="question-list short-list">
-          <li>How does Evan feel about Jessie in Chapter 1? Give one reason.<div className="writing-lines" /></li>
-          <li>Imagine you are Evan. Write 5–7 sentences explaining how you feel about Jessie.<div className="writing-lines long" /></li>
-        </ol>
-      </>}
-      {section === "Teacher Plan" && <div className="teacher-key">
-        <h3>Main Focus</h3><p>Character relationships, conflict, feelings, and inference.</p>
-        <h3>Warm-up</h3><ul><li>Do brothers and sisters always get along?</li><li>What kinds of things can siblings become competitive about?</li><li>Can you love someone but still be angry with that person?</li></ul>
-        <h3>While-reading Questions</h3><ol><li>What is Evan doing at the beginning, and what mood is he in?</li><li>Who is Jessie, and how are the siblings different?</li><li>What school change affects their relationship?</li><li>Why is Evan uncomfortable about Jessie?</li><li>What conflict seems to be developing?</li></ol>
-        <h3>Teaching Point</h3><p>Compare academic intelligence with social and interpersonal intelligence. Jessie is academically advanced, while Evan may understand social situations and feelings more easily.</p>
-        <h3>Discussion</h3><p><strong>Can someone’s success make another person feel like a failure?</strong> Discuss both sides using the siblings’ relationship as evidence.</p>
-        <h3>Chapter 1 Plot</h3><p>Evan hides in the basement after learning that his academically talented younger sister, Jessie, has skipped a grade and will join his fourth-grade class. He feels embarrassed and threatened, while logical Jessie struggles to understand his anger. Her success makes Evan insecure and creates tension between them.</p>
-      </div>}
-    </section>
-  );
-}
-
 type SiteFocus = "literature" | "vocabulary" | "speaking" | "writing";
 
 const SITE_FOCUS: SiteFocus = "literature";
@@ -4799,6 +4683,8 @@ export default function Home() {
   }), [siteResources, config.catalog, literatureBook, subcategory, level, query]);
 
   const previewResource = visibleResources.includes(selectedResource) ? selectedResource : visibleResources[0] ?? selectedResource;
+  const lemonadeResource = previewResource.contentKey?.match(/^Lemonade Ch(\d+) (Class Material|Homework|Teacher Materials|Teacher Plan)$/);
+  const lemonadeChapter = lemonadeResource && lemonadeChapters[lemonadeResource[1] as keyof typeof lemonadeChapters];
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -4875,10 +4761,10 @@ export default function Home() {
 
   const openResource = (resource: Resource) => {
     setSelectedResource(resource);
-    if (resource.contentKey && (resource.contentKey.startsWith("Seventh Grade ") || resource.shortStoryMaterial)) {
+    if (resource.contentKey && (resource.contentKey.startsWith("Seventh Grade ") || resource.contentKey.startsWith("Lemonade Ch") || resource.shortStoryMaterial)) {
       const url = new URL(window.location.href);
+      if (url.searchParams.get("resource") !== resource.contentKey || !resource.contentKey.startsWith("Lemonade Ch")) url.searchParams.delete("sheet");
       url.searchParams.set("resource", resource.contentKey);
-      url.searchParams.delete("sheet");
       url.searchParams.delete("material");
       url.hash = "selected-material";
       window.history.replaceState(null, "", url.href);
@@ -4990,7 +4876,8 @@ export default function Home() {
             const resource = siteResources.find((item) => item.contentKey === `Seventh Grade ${kind}`);
             if (resource) { setSubcategory("All"); setQuery(""); openResource(resource); }
           }}
-        /> : previewResource.contentKey?.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25) Vocabulary Pack$/) ? <WestingVocabularyMaterial chapter={Number(previewResource.contentKey.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25)/)?.[1]) as WestingVocabularyChapter} /> : previewResource.contentKey?.match(/^Lemonade Ch([2-7]) /) ? <ImportedLemonadeMaterial chapter={previewResource.contentKey.match(/^Lemonade Ch([2-7]) /)![1] as ImportedLemonadeChapter} kind={previewResource.contentKey.replace(/^Lemonade Ch[2-7] /, "")} /> : previewResource.contentKey?.startsWith("Lemonade Ch1 ") ? <LemonadeChapter1Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch7 ") ? <Chapter7Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch9 ") ? <Chapter9Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch10 ") ? <Chapter10Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch11 ") ? <Chapter11Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch12 ") ? <Chapter12Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch13 ") ? <Chapter13Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch14 ") ? <Chapter14Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch25 ") ? <Chapter25Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch24 ") ? <Chapter24Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch23 ") ? <Chapter23Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch22 ") ? <Chapter22Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch21 ") ? <Chapter21Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch20 ") ? <Chapter20Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch19 ") ? <Chapter19Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch18 ") ? <Chapter18Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch17 ") ? <Chapter17Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch16 ") ? <Chapter16Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch15 ") ? <Chapter15Material kind={previewResource.contentKey} /> : <LiteratureMaterial kind={previewResource.contentKey ?? previewResource.subcategory} />)}
+        /> : previewResource.contentKey?.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25) Vocabulary Pack$/) ? <WestingVocabularyMaterial chapter={Number(previewResource.contentKey.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25)/)?.[1]) as WestingVocabularyChapter} /> : lemonadeChapter && lemonadeResource ? <LemonadeWorksheet key={previewResource.contentKey} material={lemonadeChapter}
+          kind={lemonadeResource[2] as WorksheetKind} onPrint={value => printCurrentPage({ key: "printSeventhGrade", value })} /> : previewResource.contentKey?.startsWith("Ch7 ") ? <Chapter7Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch9 ") ? <Chapter9Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch10 ") ? <Chapter10Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch11 ") ? <Chapter11Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch12 ") ? <Chapter12Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch13 ") ? <Chapter13Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch14 ") ? <Chapter14Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch25 ") ? <Chapter25Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch24 ") ? <Chapter24Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch23 ") ? <Chapter23Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch22 ") ? <Chapter22Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch21 ") ? <Chapter21Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch20 ") ? <Chapter20Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch19 ") ? <Chapter19Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch18 ") ? <Chapter18Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch17 ") ? <Chapter17Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch16 ") ? <Chapter16Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch15 ") ? <Chapter15Material kind={previewResource.contentKey} /> : <LiteratureMaterial kind={previewResource.contentKey ?? previewResource.subcategory} />)}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 1" && <><ToeflDay1Material /><ToeflDay1Test /><ToeflDay1Answers /></>}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 2" && <><AdvancedDayMaterial day={2} /><AdvancedDayTest day={2} /><AdvancedDayAnswers day={2} /></>}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 3" && <><AdvancedDayMaterial day={3} /><AdvancedDayTest day={3} /><AdvancedDayAnswers day={3} /></>}

@@ -4,19 +4,21 @@ import { useEffect, useState, type ReactNode } from "react";
 
 type Sheet = "questions" | "answers";
 
-export function useExerciseSheet(material: string) {
+export function useExerciseSheet(material: string, syncResource = false) {
   const [exerciseSheet, setExerciseSheet] = useState<Sheet>("questions");
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    if (syncResource && params.get("resource") !== material) return;
     if (params.get("sheet") === "answers" || params.get("printValue") === "answers" || window.location.hash === "#answers") {
       setExerciseSheet("answers");
     }
-  }, [material]);
+  }, [material, syncResource]);
 
   const selectSheet = (sheet: Sheet) => {
     setExerciseSheet(sheet);
     const url = new URL(window.location.href);
+    if (syncResource) url.searchParams.set("resource", material);
     if (sheet === "answers") url.searchParams.set("sheet", "answers");
     else url.searchParams.delete("sheet");
     url.hash = "selected-material";

@@ -33,7 +33,7 @@ const scenes = [
 
 const transfer = [
   {
-    illustration: { src: "", alt: "Mina looks into her schoolbag with a pair of glasses perched on top of her head." },
+    illustration: { src: "/illustrations/mina-searching.webp", alt: "Mina looks into her schoolbag with a pair of glasses perched on top of her head." },
     prompt: "Mina is looking for her glasses. What can you see that Mina hasn’t noticed? Which kind of irony does that create?",
     answer: "Dramatic irony. We can see the glasses on top of Mina’s head while she is still searching her bag for them."
   },
@@ -51,9 +51,7 @@ function IronyQuestion({ number, prompt, answer, illustration, withAnswers }: {
   withAnswers: boolean;
 }) {
   return <div className={illustration ? "question illustrated-question" : "question"}>
-    {illustration && (illustration.src
-      ? <img src={illustration.src} alt={illustration.alt} width={840} height={560} />
-      : <p>{illustration.alt}</p>)}
+    {illustration && <img src={illustration.src} alt={illustration.alt} width={840} height={560} />}
     <p><strong>{number}.</strong> {prompt}</p>
     {withAnswers ? <p className="answer-response"><mark className="answer"><strong>{answer}</strong></mark></p> :
       <div aria-hidden="true"><div className="line" /><div className="line" /></div>}

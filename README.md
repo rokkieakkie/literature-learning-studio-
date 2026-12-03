@@ -1,6 +1,6 @@
 # Literature Learning Studio
 
-This repository contains the standalone Literature Learning Studio. The local build uses an empty hosting manifest. The deployment connection supplies the production settings. Private document links and the owner’s personal memo are maintained on the hosted site.
+GitHub `main` is the source of truth for the published Literature Learning Studio. Work and Claude submit changes through pull requests. Merging a pull request into `main` triggers the existing Literature Learning Studio build and publication in ChatGPT Sites. See [AGENTS.md](AGENTS.md) for the release and privacy rules.
 
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
