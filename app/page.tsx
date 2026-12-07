@@ -10,13 +10,16 @@ import { HonestMistakeReading } from "./honest-mistake-reading";
 import { AfterTwentyYearsReading } from "./after-twenty-years-reading";
 import { AfterTwentyYearsVocabulary } from "./after-twenty-years-vocabulary";
 import { AfterTwentyYearsClassMaterial } from "./after-twenty-years-class-material";
+import { CopAndAnthemReading } from "./cop-and-anthem-reading";
+import { CopAndAnthemVocabulary } from "./cop-and-anthem-vocabulary";
+import { CopAndAnthemClassMaterial } from "./cop-and-anthem-class-material";
 import { LiteratureVocabularyTest } from "./literature-vocabulary-test";
 import { SeventhGradeMaterial, seventhGradeKinds, type SeventhGradeKind } from "./seventh-grade-material";
 
 type Catalog = "Literature" | "TOEFL" | "SAT";
 type Level = "Basic" | "Intermediate" | "Upper Intermediate" | "Advanced";
 const novels = ["The Westing Game", "The Lemonade War"] as const;
-const shortStories = ["Seventh Grade", "An Honest Mistake", "The Ransom of Red Chief", "After Twenty Years"] as const;
+const shortStories = ["Seventh Grade", "An Honest Mistake", "The Ransom of Red Chief", "After Twenty Years", "The Cop and the Anthem"] as const;
 const literatureTitles = [...novels, ...shortStories];
 type LiteratureBook = (typeof literatureTitles)[number] | "Short Stories";
 
@@ -28,7 +31,7 @@ type Resource = {
   meta: string;
   level?: Level;
   contentKey?: string;
-  shortStoryMaterial?: "honest-mistake" | "after-twenty" | "after-twenty-class" | "after-twenty-foreshadowing" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
+  shortStoryMaterial?: "honest-mistake" | "cop-anthem" | "cop-anthem-summary" | "cop-anthem-vocabulary" | "cop-anthem-vocabulary-test" | "after-twenty" | "after-twenty-class" | "after-twenty-foreshadowing" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
   accent: string;
 };
 
@@ -108,6 +111,10 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Class Material", title: "After Twenty Years · Situational Irony", detail: "Compare the reunion Bob expects with what actually happens.", meta: "Student worksheet + teacher key", contentKey: "After Twenty Years Situational Irony", accent: "blue", shortStoryMaterial: "after-twenty-irony" },
   { catalog: "Literature", subcategory: "Vocabulary", title: "After Twenty Years · Vocabulary", detail: "Ten story words, Korean meanings, English definitions, and sentence writing.", meta: "10 words + sentence practice", contentKey: "After Twenty Years Vocabulary", accent: "coral", shortStoryMaterial: "after-twenty-vocabulary" },
   { catalog: "Literature", subcategory: "Vocabulary Test", title: "After Twenty Years · Vocabulary Test", detail: "Write definitions and sentences, then explain what Bob does not realize about the policeman.", meta: "Printable student test", contentKey: "After Twenty Years Vocabulary Test", accent: "coral", shortStoryMaterial: "after-twenty-vocabulary-test" },
+  { catalog: "Literature", subcategory: "Reading", title: "The Cop and the Anthem · Reading", detail: "Soapy, a homeless man, tries to get arrested so he can spend the winter in jail.", meta: "O. Henry", contentKey: "The Cop and the Anthem Reading", accent: "coral", shortStoryMaterial: "cop-anthem" },
+  { catalog: "Literature", subcategory: "Class Material", title: "The Cop and the Anthem · Summary Writing", detail: "Pick key events, combine similar ones, fill in Somebody-Wanted-But-So-Then, and write a summary.", meta: "Student worksheet + teacher key", contentKey: "The Cop and the Anthem Summary Writing", accent: "gold", shortStoryMaterial: "cop-anthem-summary" },
+  { catalog: "Literature", subcategory: "Vocabulary", title: "The Cop and the Anthem · Vocabulary", detail: "Ten story words, Korean meanings, English definitions, and sentence writing.", meta: "10 words + sentence practice", contentKey: "The Cop and the Anthem Vocabulary", accent: "coral", shortStoryMaterial: "cop-anthem-vocabulary" },
+  { catalog: "Literature", subcategory: "Vocabulary Test", title: "The Cop and the Anthem · Vocabulary Test", detail: "Write definitions and sentences, then explain the ironic ending.", meta: "Printable student test", contentKey: "The Cop and the Anthem Vocabulary Test", accent: "coral", shortStoryMaterial: "cop-anthem-vocabulary-test" },
   { catalog: "Literature", subcategory: "Reading", title: "The Ransom of Red Chief · Reading", detail: "Sam and Bill kidnap a boy who thinks the whole thing is a game.", meta: "O. Henry", contentKey: "The Ransom of Red Chief Reading", accent: "gold", shortStoryMaterial: "red-chief" },
   { catalog: "Literature", subcategory: "Class Material", title: "The Ransom of Red Chief · Class Material", detail: "Critical thinking, creative writing, and social issues.", meta: "Worksheet + answer key", contentKey: "The Ransom of Red Chief Class Material", accent: "gold", shortStoryMaterial: "red-chief-class" },
   { catalog: "Literature", subcategory: "Class Material", title: "The Ransom of Red Chief · Situational & Dramatic Irony", detail: "Compare who pays the ransom with who knows Johnny is behind Bill.", meta: "Student worksheet + teacher key", contentKey: "The Ransom of Red Chief Irony", accent: "blue", shortStoryMaterial: "red-chief-irony" },
@@ -4844,6 +4851,18 @@ export default function Home() {
         {visibleResources.length > 0 && previewResource.shortStoryMaterial === "honest-mistake" && <HonestMistakeReading />}
         {visibleResources.length > 0 && previewResource.shortStoryMaterial === "red-chief" && <RansomReading onPrint={() => printCurrentPage()} />}
         {visibleResources.length > 0 && previewResource.shortStoryMaterial === "after-twenty" && <AfterTwentyYearsReading onPrint={() => printCurrentPage()} />}
+        {visibleResources.length > 0 && previewResource.shortStoryMaterial === "cop-anthem" && <CopAndAnthemReading onPrint={() => printCurrentPage()} />}
+        {visibleResources.length > 0 && previewResource.shortStoryMaterial === "cop-anthem-summary" && <CopAndAnthemClassMaterial
+          key={previewResource.contentKey}
+          onPrint={(value) => printCurrentPage({ key: "printSeventhGrade", value })} />}
+        {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "cop-anthem-vocabulary" || previewResource.shortStoryMaterial === "cop-anthem-vocabulary-test") && <CopAndAnthemVocabulary
+          kind={previewResource.shortStoryMaterial === "cop-anthem-vocabulary-test" ? "Vocabulary Test" : "Vocabulary"}
+          onPrint={(value) => value === "test" ? printLiteratureVocabulary("test") : printCurrentPage({ key: "printSeventhGrade", value })}
+          onOpen={(part) => {
+            const resource = siteResources.find((item) => item.contentKey === `The Cop and the Anthem ${part}`);
+            if (resource) { setSubcategory("All"); setQuery(""); openResource(resource); }
+          }}
+        />}
         {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "after-twenty-class" || previewResource.shortStoryMaterial === "after-twenty-foreshadowing" || previewResource.shortStoryMaterial === "after-twenty-irony") && <AfterTwentyYearsClassMaterial
           key={previewResource.contentKey}
           lesson={previewResource.shortStoryMaterial === "after-twenty-foreshadowing" ? "Foreshadowing" : previewResource.shortStoryMaterial === "after-twenty-irony" ? "Situational Irony" : "Class Material"}
