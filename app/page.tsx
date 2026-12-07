@@ -34,7 +34,7 @@ type Resource = {
   meta: string;
   level?: Level;
   contentKey?: string;
-  shortStoryMaterial?: "honest-mistake" | "cop-anthem" | "cop-anthem-summary" | "cop-anthem-vocabulary" | "cop-anthem-vocabulary-test" | "gift-magi" | "gift-magi-class" | "gift-magi-vocabulary" | "gift-magi-vocabulary-test" | "after-twenty" | "after-twenty-class" | "after-twenty-foreshadowing" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
+  shortStoryMaterial?: "honest-mistake" | "cop-anthem" | "cop-anthem-summary" | "cop-anthem-vocabulary" | "cop-anthem-vocabulary-test" | "gift-magi" | "gift-magi-class" | "gift-magi-irony" | "gift-magi-vocabulary" | "gift-magi-vocabulary-test" | "after-twenty" | "after-twenty-class" | "after-twenty-foreshadowing" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
   accent: string;
 };
 
@@ -120,6 +120,7 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Vocabulary Test", title: "The Cop and the Anthem · Vocabulary Test", detail: "Write definitions and sentences, then explain the ironic ending.", meta: "Printable student test", contentKey: "The Cop and the Anthem Vocabulary Test", accent: "coral", shortStoryMaterial: "cop-anthem-vocabulary-test" },
   { catalog: "Literature", subcategory: "Reading", title: "The Gift of the Magi · Reading", detail: "Della and Jim each give up their greatest treasure to buy the other a Christmas present.", meta: "O. Henry", contentKey: "The Gift of the Magi Reading", accent: "green", shortStoryMaterial: "gift-magi" },
   { catalog: "Literature", subcategory: "Class Material", title: "The Gift of the Magi · Class Material", detail: "Critical thinking, creative writing, and social issues.", meta: "Worksheet + answer key", contentKey: "The Gift of the Magi Class Material", accent: "gold", shortStoryMaterial: "gift-magi-class" },
+  { catalog: "Literature", subcategory: "Class Material", title: "The Gift of the Magi · Situational Irony", detail: "Compare the Christmas Della and Jim expect with what actually happens.", meta: "Student worksheet + teacher key", contentKey: "The Gift of the Magi Situational Irony", accent: "blue", shortStoryMaterial: "gift-magi-irony" },
   { catalog: "Literature", subcategory: "Vocabulary", title: "The Gift of the Magi · Vocabulary", detail: "Ten story words, Korean meanings, English definitions, and sentence writing.", meta: "10 words + sentence practice", contentKey: "The Gift of the Magi Vocabulary", accent: "coral", shortStoryMaterial: "gift-magi-vocabulary" },
   { catalog: "Literature", subcategory: "Vocabulary Test", title: "The Gift of the Magi · Vocabulary Test", detail: "Write definitions and sentences, then explain why Della and Jim's gifts turn out to be useless.", meta: "Printable student test", contentKey: "The Gift of the Magi Vocabulary Test", accent: "coral", shortStoryMaterial: "gift-magi-vocabulary-test" },
   { catalog: "Literature", subcategory: "Reading", title: "The Ransom of Red Chief · Reading", detail: "Sam and Bill kidnap a boy who thinks the whole thing is a game.", meta: "O. Henry", contentKey: "The Ransom of Red Chief Reading", accent: "gold", shortStoryMaterial: "red-chief" },
@@ -4883,7 +4884,9 @@ export default function Home() {
           }}
         />}
         {visibleResources.length > 0 && previewResource.shortStoryMaterial === "gift-magi" && <GiftOfTheMagiReading onPrint={() => printCurrentPage()} />}
-        {visibleResources.length > 0 && previewResource.shortStoryMaterial === "gift-magi-class" && <GiftOfTheMagiClassMaterial
+        {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "gift-magi-class" || previewResource.shortStoryMaterial === "gift-magi-irony") && <GiftOfTheMagiClassMaterial
+          key={previewResource.contentKey}
+          lesson={previewResource.shortStoryMaterial === "gift-magi-irony" ? "Situational Irony" : "Class Material"}
           onPrint={(value) => printCurrentPage({ key: "printSeventhGrade", value })} />}
         {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "gift-magi-vocabulary" || previewResource.shortStoryMaterial === "gift-magi-vocabulary-test") && <GiftOfTheMagiVocabulary
           kind={previewResource.shortStoryMaterial === "gift-magi-vocabulary-test" ? "Vocabulary Test" : "Vocabulary"}

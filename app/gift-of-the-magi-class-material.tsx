@@ -1,5 +1,6 @@
 "use client";
 
+import { GiftOfTheMagiSituationalIronySheet } from "./gift-of-the-magi-irony-sheet";
 import { ShortStoryExerciseTabs, useExerciseSheet } from "./short-story-exercise-tabs";
 
 const sections = [
@@ -70,17 +71,21 @@ function ClassMaterialSheet({ withAnswers }: { withAnswers: boolean }) {
   </article>;
 }
 
-export function GiftOfTheMagiClassMaterial({ onPrint }: {
+export type GiftOfTheMagiLesson = "Class Material" | "Situational Irony";
+
+export function GiftOfTheMagiClassMaterial({ lesson = "Class Material", onPrint }: {
+  lesson?: GiftOfTheMagiLesson;
   onPrint: (sheet: "questions" | "answers") => void;
 }) {
-  const { exerciseSheet, selectSheet } = useExerciseSheet("The Gift of the Magi Class Material");
-  return <section id="selected-material" className="full-material seventh-grade-material ransom-class-material" aria-label="The Gift of the Magi · Class Material">
+  const { exerciseSheet, selectSheet } = useExerciseSheet(`The Gift of the Magi ${lesson}`);
+  const Sheet = lesson === "Class Material" ? ClassMaterialSheet : GiftOfTheMagiSituationalIronySheet;
+  return <section id="selected-material" className="full-material seventh-grade-material ransom-class-material" aria-label={`The Gift of the Magi · ${lesson}`}>
     <style media="print">{`@page { size: A4 portrait; margin: 16mm 17mm; }`}</style>
     <div className="material-title-row">
-      <div><span>THE GIFT OF THE MAGI · O. HENRY</span><h2>Class Material</h2></div>
+      <div><span>THE GIFT OF THE MAGI · O. HENRY</span><h2>{lesson}</h2></div>
       <button type="button" onClick={() => onPrint(exerciseSheet)}>{exerciseSheet === "questions" ? "Print questions" : "Print answers"}</button>
     </div>
     <ShortStoryExerciseTabs exerciseSheet={exerciseSheet} selectSheet={selectSheet}
-      questions={<ClassMaterialSheet withAnswers={false} />} answers={<ClassMaterialSheet withAnswers />} />
+      questions={<Sheet withAnswers={false} />} answers={<Sheet withAnswers />} />
   </section>;
 }
