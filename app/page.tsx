@@ -13,13 +13,16 @@ import { AfterTwentyYearsClassMaterial } from "./after-twenty-years-class-materi
 import { CopAndAnthemReading } from "./cop-and-anthem-reading";
 import { CopAndAnthemVocabulary } from "./cop-and-anthem-vocabulary";
 import { CopAndAnthemClassMaterial } from "./cop-and-anthem-class-material";
+import { GiftOfTheMagiReading } from "./gift-of-the-magi-reading";
+import { GiftOfTheMagiVocabulary } from "./gift-of-the-magi-vocabulary";
+import { GiftOfTheMagiClassMaterial } from "./gift-of-the-magi-class-material";
 import { LiteratureVocabularyTest } from "./literature-vocabulary-test";
 import { SeventhGradeMaterial, seventhGradeKinds, type SeventhGradeKind } from "./seventh-grade-material";
 
 type Catalog = "Literature" | "TOEFL" | "SAT";
 type Level = "Basic" | "Intermediate" | "Upper Intermediate" | "Advanced";
 const novels = ["The Westing Game", "The Lemonade War"] as const;
-const shortStories = ["Seventh Grade", "An Honest Mistake", "The Ransom of Red Chief", "After Twenty Years", "The Cop and the Anthem"] as const;
+const shortStories = ["Seventh Grade", "An Honest Mistake", "The Ransom of Red Chief", "After Twenty Years", "The Cop and the Anthem", "The Gift of the Magi"] as const;
 const literatureTitles = [...novels, ...shortStories];
 type LiteratureBook = (typeof literatureTitles)[number] | "Short Stories";
 
@@ -31,7 +34,7 @@ type Resource = {
   meta: string;
   level?: Level;
   contentKey?: string;
-  shortStoryMaterial?: "honest-mistake" | "cop-anthem" | "cop-anthem-summary" | "cop-anthem-vocabulary" | "cop-anthem-vocabulary-test" | "after-twenty" | "after-twenty-class" | "after-twenty-foreshadowing" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
+  shortStoryMaterial?: "honest-mistake" | "cop-anthem" | "cop-anthem-summary" | "cop-anthem-vocabulary" | "cop-anthem-vocabulary-test" | "gift-magi" | "gift-magi-class" | "gift-magi-irony" | "gift-magi-vocabulary" | "gift-magi-vocabulary-test" | "after-twenty" | "after-twenty-class" | "after-twenty-foreshadowing" | "after-twenty-irony" | "after-twenty-vocabulary" | "after-twenty-vocabulary-test" | "red-chief" | "red-chief-class" | "red-chief-irony" | "red-chief-vocabulary" | "red-chief-vocabulary-test";
   accent: string;
 };
 
@@ -115,6 +118,11 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Class Material", title: "The Cop and the Anthem · Summary Writing", detail: "Pick key events, combine similar ones, fill in Somebody-Wanted-But-So-Then, and write a summary.", meta: "Student worksheet + teacher key", contentKey: "The Cop and the Anthem Summary Writing", accent: "gold", shortStoryMaterial: "cop-anthem-summary" },
   { catalog: "Literature", subcategory: "Vocabulary", title: "The Cop and the Anthem · Vocabulary", detail: "Ten story words, Korean meanings, English definitions, and sentence writing.", meta: "10 words + sentence practice", contentKey: "The Cop and the Anthem Vocabulary", accent: "coral", shortStoryMaterial: "cop-anthem-vocabulary" },
   { catalog: "Literature", subcategory: "Vocabulary Test", title: "The Cop and the Anthem · Vocabulary Test", detail: "Write definitions and sentences, then explain the ironic ending.", meta: "Printable student test", contentKey: "The Cop and the Anthem Vocabulary Test", accent: "coral", shortStoryMaterial: "cop-anthem-vocabulary-test" },
+  { catalog: "Literature", subcategory: "Reading", title: "The Gift of the Magi · Reading", detail: "Della and Jim each give up their greatest treasure to buy the other a Christmas present.", meta: "O. Henry", contentKey: "The Gift of the Magi Reading", accent: "green", shortStoryMaterial: "gift-magi" },
+  { catalog: "Literature", subcategory: "Class Material", title: "The Gift of the Magi · Class Material", detail: "Critical thinking, creative writing, and social issues.", meta: "Worksheet + answer key", contentKey: "The Gift of the Magi Class Material", accent: "gold", shortStoryMaterial: "gift-magi-class" },
+  { catalog: "Literature", subcategory: "Class Material", title: "The Gift of the Magi · Situational Irony", detail: "Compare the Christmas Della and Jim expect with what actually happens.", meta: "Student worksheet + teacher key", contentKey: "The Gift of the Magi Situational Irony", accent: "blue", shortStoryMaterial: "gift-magi-irony" },
+  { catalog: "Literature", subcategory: "Vocabulary", title: "The Gift of the Magi · Vocabulary", detail: "Ten story words, Korean meanings, English definitions, and sentence writing.", meta: "10 words + sentence practice", contentKey: "The Gift of the Magi Vocabulary", accent: "coral", shortStoryMaterial: "gift-magi-vocabulary" },
+  { catalog: "Literature", subcategory: "Vocabulary Test", title: "The Gift of the Magi · Vocabulary Test", detail: "Write definitions and sentences, then explain why Della and Jim's gifts turn out to be useless.", meta: "Printable student test", contentKey: "The Gift of the Magi Vocabulary Test", accent: "coral", shortStoryMaterial: "gift-magi-vocabulary-test" },
   { catalog: "Literature", subcategory: "Reading", title: "The Ransom of Red Chief · Reading", detail: "Sam and Bill kidnap a boy who thinks the whole thing is a game.", meta: "O. Henry", contentKey: "The Ransom of Red Chief Reading", accent: "gold", shortStoryMaterial: "red-chief" },
   { catalog: "Literature", subcategory: "Class Material", title: "The Ransom of Red Chief · Class Material", detail: "Critical thinking, creative writing, and social issues.", meta: "Worksheet + answer key", contentKey: "The Ransom of Red Chief Class Material", accent: "gold", shortStoryMaterial: "red-chief-class" },
   { catalog: "Literature", subcategory: "Class Material", title: "The Ransom of Red Chief · Situational & Dramatic Irony", detail: "Compare who pays the ransom with who knows Johnny is behind Bill.", meta: "Student worksheet + teacher key", contentKey: "The Ransom of Red Chief Irony", accent: "blue", shortStoryMaterial: "red-chief-irony" },
@@ -4872,6 +4880,19 @@ export default function Home() {
           onPrint={(value) => value === "test" ? printLiteratureVocabulary("test") : printCurrentPage({ key: "printSeventhGrade", value })}
           onOpen={(part) => {
             const resource = siteResources.find((item) => item.contentKey === `After Twenty Years ${part}`);
+            if (resource) { setSubcategory("All"); setQuery(""); openResource(resource); }
+          }}
+        />}
+        {visibleResources.length > 0 && previewResource.shortStoryMaterial === "gift-magi" && <GiftOfTheMagiReading onPrint={() => printCurrentPage()} />}
+        {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "gift-magi-class" || previewResource.shortStoryMaterial === "gift-magi-irony") && <GiftOfTheMagiClassMaterial
+          key={previewResource.contentKey}
+          lesson={previewResource.shortStoryMaterial === "gift-magi-irony" ? "Situational Irony" : "Class Material"}
+          onPrint={(value) => printCurrentPage({ key: "printSeventhGrade", value })} />}
+        {visibleResources.length > 0 && (previewResource.shortStoryMaterial === "gift-magi-vocabulary" || previewResource.shortStoryMaterial === "gift-magi-vocabulary-test") && <GiftOfTheMagiVocabulary
+          kind={previewResource.shortStoryMaterial === "gift-magi-vocabulary-test" ? "Vocabulary Test" : "Vocabulary"}
+          onPrint={(value) => value === "test" ? printLiteratureVocabulary("test") : printCurrentPage({ key: "printSeventhGrade", value })}
+          onOpen={(part) => {
+            const resource = siteResources.find((item) => item.contentKey === `The Gift of the Magi ${part}`);
             if (resource) { setSubcategory("All"); setQuery(""); openResource(resource); }
           }}
         />}
