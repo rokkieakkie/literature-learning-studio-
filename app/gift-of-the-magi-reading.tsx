@@ -1,6 +1,60 @@
+"use client";
+
+import { useState } from "react";
+
+const meanings = {
+  imputation: {
+    general: "A suggestion that someone has a fault or has done something wrong.",
+    passage: "Della feels that the shopkeepers are accusing her of being stingy, even though no one says it out loud.",
+  },
+  parsimony: {
+    general: "An extreme unwillingness to spend money.",
+    passage: "Here it means the stinginess Della fears the shopkeepers see in her when she bargains to save even a penny.",
+  },
+};
+
+type GlossaryWord = keyof typeof meanings;
+
 export function GiftOfTheMagiReading({ onPrint }: { onPrint: () => void }) {
+  const [selectedWord, setSelectedWord] = useState<GlossaryWord | null>(null);
+
+  function wordButton(word: GlossaryWord) {
+    return (
+      <button
+        type="button"
+        className="magi-glossary-word"
+        aria-expanded={selectedWord === word}
+        aria-controls="magi-word-meaning"
+        onClick={() => setSelectedWord(current => current === word ? null : word)}
+      >
+        {word}
+      </button>
+    );
+  }
+
   return (
     <section id="selected-material" className="full-material ransom-reading gift-magi-reading" aria-labelledby="gift-magi-reading-title">
+      <style>{`
+        .magi-glossary-word {
+          padding: 0; border: 0; background: transparent; color: var(--blue-dark);
+          font: inherit; cursor: pointer; text-decoration: underline dotted;
+          text-underline-offset: .18em;
+        }
+        .magi-glossary-word[aria-expanded="true"] { text-decoration-style: solid; }
+        .magi-glossary-word:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+        .magi-word-card {
+          margin: 0 0 1.25em; padding: .8em 1em; border-left: 3px solid var(--blue);
+          background: #f3f7fc; font: 1rem/1.5 system-ui, sans-serif;
+        }
+        .magi-word-card dl { margin: .5em 0 0; }
+        .magi-word-card dt { font-weight: 600; }
+        .magi-word-card dd { margin: 0; }
+        .magi-word-card dd + dt { margin-top: .5em; }
+        @media print {
+          .magi-glossary-word { color: inherit; text-decoration: none; }
+          .magi-word-card { display: none !important; }
+        }
+      `}</style>
       <style media="print">{`@page { size: A4 portrait; margin: 20mm 17mm 18mm; }`}</style>
       <div className="material-title-row">
         <div>
@@ -13,7 +67,20 @@ export function GiftOfTheMagiReading({ onPrint }: { onPrint: () => void }) {
         </div>
       </div>
       <article className="sg-story" lang="en">
-        <p>One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one’s cheeks burned with the silent imputation of parsimony that such close dealing implied. Three times Della counted it. One dollar and eighty-seven cents. And the next day would be Christmas.</p>
+        <p>One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Pennies saved one and two at a time by bulldozing the grocer and the vegetable man and the butcher until one’s cheeks burned with the silent {wordButton("imputation")} of {wordButton("parsimony")} that such close dealing implied. Three times Della counted it. One dollar and eighty-seven cents. And the next day would be Christmas.</p>
+        <div id="magi-word-meaning" aria-live="polite" aria-atomic="true">
+          {selectedWord && (
+            <div className="magi-word-card">
+              <strong>{selectedWord}</strong>
+              <dl>
+                <dt>General meaning</dt>
+                <dd>{meanings[selectedWord].general}</dd>
+                <dt>In this passage</dt>
+                <dd>{meanings[selectedWord].passage}</dd>
+              </dl>
+            </div>
+          )}
+        </div>
         <p>There was clearly nothing to do but flop down on the shabby little couch and howl. So Della did it. Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles, with sniffles predominating.</p>
         <p>While the mistress of the home is gradually subsiding from the first stage to the second, take a look at the home. A furnished flat at $8 per week. It did not exactly beggar description, but it certainly had that word on the lookout for the mendicancy squad.</p>
         <p>In the vestibule below was a letter-box into which no letter would go, and an electric button from which no mortal finger could coax a ring. Also appertaining thereunto was a card bearing the name “Mr. James Dillingham Young.”</p>
