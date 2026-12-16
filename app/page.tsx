@@ -107,6 +107,12 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Vocabulary", title: "The Westing Game · Chapter 25 Vocabulary", detail: "Ten chapter study words with English definitions, Korean meanings, and a printable test", meta: "List + test", contentKey: "Ch25 Vocabulary Pack", accent: "coral" },
   { catalog: "Literature", subcategory: "Short Answer", title: "The Westing Game · Chapter 25 Class Material", detail: "Westing's wake: identity clues, the queen's sacrifice, and testing a theory", meta: "Student sheet + teacher page", contentKey: "Ch25 Class Material", accent: "gold" },
   { catalog: "Literature", subcategory: "Essay", title: "The Westing Game · Chapter 25 Homework & Quiz", detail: "Five short answers and five five-choice questions, with explanations on a separate page", meta: "Student page + teacher page", contentKey: "Ch25 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Vocabulary", title: "The Westing Game · Chapter 26 Vocabulary", detail: "Ten chapter study words with English definitions, Korean meanings, and a printable test", meta: "List + test", contentKey: "Ch26 Vocabulary Pack", accent: "coral" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Westing Game · Chapter 26 Class Material", detail: "Turtle's trial: witness testimony, evidence, identity, and responsible judgment", meta: "Student sheet + teacher page", contentKey: "Ch26 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Westing Game · Chapter 26 Homework & Quiz", detail: "Five short answers and five five-choice questions, with explanations on a separate page", meta: "Student page + teacher page", contentKey: "Ch26 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Vocabulary", title: "The Westing Game · Chapter 27 Vocabulary", detail: "Ten chapter study words with English definitions, Korean meanings, and a printable test", meta: "List + test", contentKey: "Ch27 Vocabulary Pack", accent: "coral" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Westing Game · Chapter 27 Class Material", detail: "A happy Fourth: the final will, a burning mansion, identity, fairness, and new beginnings", meta: "Student sheet + teacher page", contentKey: "Ch27 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Westing Game · Chapter 27 Homework & Quiz", detail: "Five short answers and five five-choice questions, with explanations on a separate page", meta: "Student page + teacher page", contentKey: "Ch27 Homework", accent: "green" },
   { catalog: "Literature", subcategory: "Reading", title: "An Honest Mistake · Reading", detail: "Karie is one spelling test away from winning a dictionary.", meta: "Karen Meissner", contentKey: "An Honest Mistake Reading", accent: "blue", shortStoryMaterial: "honest-mistake" },
   { catalog: "Literature", subcategory: "Reading", title: "After Twenty Years · Reading", detail: "Bob keeps a twenty-year-old promise to meet his friend Jimmy in New York.", meta: "O. Henry", contentKey: "After Twenty Years Reading", accent: "coral", shortStoryMaterial: "after-twenty" },
   { catalog: "Literature", subcategory: "Class Material", title: "After Twenty Years · Class Material", detail: "Critical thinking, creative writing, and social issues.", meta: "Worksheet + answer key", contentKey: "After Twenty Years Class Material", accent: "gold", shortStoryMaterial: "after-twenty-class" },
@@ -157,6 +163,24 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 8 Class Material", detail: "Going Global · Plot, friendship, and the decision to make the calls", meta: "Student page + answer page", contentKey: "Lemonade Ch8 Class Material", accent: "gold" },
   { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 8 Homework", detail: "Going Global · Plot retelling, the lock box, and three homework choices", meta: "Student page + answer page", contentKey: "Lemonade Ch8 Homework", accent: "green" },
   { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 8 Teacher Materials", detail: "Going Global · Plot summary, teaching sequence, and suggested answers", meta: "Teacher resources", contentKey: "Lemonade Ch8 Teacher Materials", accent: "purple" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 9 Class Material", detail: "Negotiation · A missed shot, a private joke, and a truce that slips away", meta: "Student page + answer page", contentKey: "Lemonade Ch9 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 9 Homework", detail: "Negotiation · Retelling the offer and hearing two sides of a conversation", meta: "Student page + answer page", contentKey: "Lemonade Ch9 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 9 Teacher Materials", detail: "Negotiation · Plot, character clues, and a negotiation role-play", meta: "Teacher resources", contentKey: "Lemonade Ch9 Teacher Materials", accent: "purple" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 10 Class Material", detail: "Malicious Mischief · Two shares, a narrow lead, and a choice in the garage", meta: "Student page + answer page", contentKey: "Lemonade Ch10 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 10 Homework", detail: "Malicious Mischief · Reconstructing a decision and writing a different ending", meta: "Student page + answer page", contentKey: "Lemonade Ch10 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 10 Teacher Materials", detail: "Malicious Mischief · Plot, money comparison, and a pause for empathy", meta: "Teacher resources", contentKey: "Lemonade Ch10 Teacher Materials", accent: "purple" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 11 Class Material", detail: "A Total Loss · Customer complaints, clues at home, and Evan’s response", meta: "Student page + answer page", contentKey: "Lemonade Ch11 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 11 Homework", detail: "A Total Loss · A witness report, a private decision, and a fair remedy", meta: "Student page + answer page", contentKey: "Lemonade Ch11 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 11 Teacher Materials", detail: "A Total Loss · Plot, evidence chart, and two kinds of loss", meta: "Teacher resources", contentKey: "Lemonade Ch11 Teacher Materials", accent: "purple" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 12 Class Material", detail: "Waiting Period · A crowded beach, two kinds of fun, and the ride home", meta: "Student page + answer page", contentKey: "Lemonade Ch12 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 12 Homework", detail: "Waiting Period · A changing mood, paired postcards, and a missing conversation", meta: "Student page + answer page", contentKey: "Lemonade Ch12 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 12 Teacher Materials", detail: "Waiting Period · Plot, point of view, and the meaning of waiting", meta: "Teacher resources", contentKey: "Lemonade Ch12 Teacher Materials", accent: "purple" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 13 Class Material", detail: "Crisis Management · Basketball, an invitation, and a clue in Jack’s room", meta: "Student page + answer page", contentKey: "Lemonade Ch13 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 13 Homework", detail: "Crisis Management · A scene change, an incident report, and a careful question", meta: "Student page + answer page", contentKey: "Lemonade Ch13 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 13 Teacher Materials", detail: "Crisis Management · Plot, suspense, and the limits of evidence", meta: "Teacher resources", contentKey: "Lemonade Ch13 Teacher Materials", accent: "purple" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Lemonade War · Chapter 14 Class Material", detail: "Reconciliation · The lock box, the fear behind the contest, and the final poster", meta: "Student page + answer page", contentKey: "Lemonade Ch14 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Lemonade War · Chapter 14 Homework", detail: "Reconciliation · Two versions of the score, an apology, and a new partnership", meta: "Student page + answer page", contentKey: "Lemonade Ch14 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Teacher Materials", title: "The Lemonade War · Chapter 14 Teacher Materials", detail: "Reconciliation · Plot, the 89-cent difference, and how to read the closing pages", meta: "Teacher resources", contentKey: "Lemonade Ch14 Teacher Materials", accent: "purple" },
 
   { catalog: "TOEFL", subcategory: "Vocabulary", title: "TOEFL Vocabulary · Basic", detail: "Essential academic words with simple definitions and Korean meanings", meta: "20 words", level: "Basic", accent: "blue" },
   { catalog: "TOEFL", subcategory: "Vocabulary", title: "TOEFL Vocabulary · Intermediate", detail: "Academic words with definitions, Korean meanings, and guided practice", meta: "25 words", level: "Intermediate", accent: "blue" },
@@ -4395,6 +4419,196 @@ function Chapter25Material({ kind }: { kind: string }) {
   </section>;
 }
 
+const chapter26Vocabulary = [
+  ["gavel", "a small hammer used by a judge to call a court to order", "법정에서 쓰는 의사봉"],
+  ["stenographer", "a person who records spoken words quickly", "속기사"],
+  ["flaw", "a weakness, mistake, or imperfection", "결점, 오류"],
+  ["accomplice", "a person who helps another person commit a crime or secret act", "공범, 협력자"],
+  ["interceded", "acted or spoke to help someone in a difficult situation", "중재했다, 대신 나섰다"],
+  ["bristled", "reacted with anger or strong annoyance", "화가 나서 발끈했다"],
+  ["baffled", "completely confused or unable to understand", "몹시 당황한, 이해하지 못한"],
+  ["booty", "valuable things that have been stolen", "훔친 물건, 전리품"],
+  ["fib", "a small lie that is usually not very serious", "작은 거짓말"],
+  ["benefactor", "a person who gives money or help to another person", "후원자, 은인"],
+] as const;
+
+const chapter26Homework = [
+  { q: "What roles do Judge Ford, Turtle, and Sydelle take in the mock trial?", answer: "Judge Ford presides as the judge, thirteen-year-old Turtle acts as the lawyer, and Sydelle records the testimony as the court stenographer." },
+  { q: "What does Chris say about the limping person at the Westing house?", answer: "Chris identifies the limping person as Dr. Sikes, Westing's friend. This connects Sikes to the events at the mansion." },
+  { q: "What surprising truth does Otis Amber reveal about himself and his work?", answer: "Otis is a licensed private investigator. Sam Westing hired him to watch Crow, Barney Northrup hired him to investigate six possible tenants, and Judge Ford hired him to investigate the heirs." },
+  { q: "What medical evidence does Denton Deere give about Westing and Sandy?", answer: "Denton says the body in the coffin could have been a wax dummy. He believes Sandy had a heart attack, confirms the bruise on Sandy's shin, and agrees that lemon juice could not have killed him." },
+  { q: "How does Turtle understand the unfinished sentence in the will?", answer: "She joins the end of one section to the heading of the next: the winner must find the FOURTH. Turtle realizes that Windy Windkloppel used four identities, but she does not reveal the fourth one." },
+] as const;
+
+const chapter26ClassQuestions = [
+  { q: "Why is witness testimony more useful than another quick guess?", answer: "Each witness adds a fact that can be checked against other facts. The trial lets Turtle build a connected explanation instead of depending on one person's suspicion." },
+  { q: "How does Turtle use Denton Deere's testimony to defend Crow?", answer: "Denton cannot prove Westing's body was real, and he says Sandy probably died from a heart attack. He also shows that lemon juice was not a deadly poison, so Crow's actions do not prove murder." },
+  { q: "Why might Turtle keep the fourth identity secret at the end?", answer: "She may want to confirm her answer and protect her chance to win. She also understands that revealing an identity without a plan could confuse the group or warn the person involved." },
+] as const;
+
+const chapter26Quiz = [
+  { q: "Who acts as the young lawyer in the mock trial?", a: ["Angela Wexler", "Turtle Wexler", "Sydelle Pulaski", "Judge Ford", "Grace Wexler"], answer: "B", note: "Turtle organizes the evidence and questions the witnesses while Judge Ford presides." },
+  { q: "Who does Chris identify as the limping person?", a: ["Dr. Sikes", "Denton Deere", "Otis Amber", "Barney Northrup", "E. J. Plum"], answer: "A", note: "Chris recognizes Dr. Sikes as the person he saw entering the Westing house." },
+  { q: "What is Otis Amber's real profession?", a: ["Police officer", "Lawyer", "Private investigator", "Doctor", "Newspaper reporter"], answer: "C", note: "Otis reveals that he is a licensed private investigator who worked for several clients." },
+  { q: "What does Madame Hoo return to the group?", a: ["The missing will", "The heirs' clues", "Sandy's flask", "The stolen possessions", "Westing's money"], answer: "D", note: "Madame Hoo returns the items she stole, and the group responds with sympathy and forgiveness." },
+  { q: "Which word completes Turtle's reading of the will?", a: ["Murderer", "Partner", "Fourth", "Heir", "Winner"], answer: "C", note: "Turtle reads the unfinished sentence together with the next section heading: the winner will be the one who finds the FOURTH." },
+] as const;
+
+function Chapter26Material({ kind }: { kind: string }) {
+  const isClass = kind === "Ch26 Class Material";
+  return <section className={`full-material chapter16-material ${isClass ? "chapter12-class-material" : "chapter10-homework-material"}`} id="selected-material">
+    <div className="material-title-row"><div><span>THE WESTING GAME · CHAPTER 26 · TURTLE&apos;S TRIAL</span><h2>{isClass ? "Class Material" : "Homework & Quiz"}</h2></div><button onClick={() => printCurrentPage()}>Print Both Pages</button></div>
+    <Chapter16PrintButtons />
+    <section className={`chapter16-student ${isClass ? "chapter11-class-sheet" : "chapter10-student-page"}`}>
+      <h3 className="chapter16-page-label">Chapter 26 · {isClass ? "Class Material" : "Homework & Quiz"}</h3>
+      <div className="student-info"><span>Name: ________________________</span><span>Date: ________________</span></div>
+      <p className="instructions">Use only Chapter 26. Give a chapter detail to support each answer.</p>
+      {isClass ? <>
+        <ChapterSummary chapter={26} />
+        <h3>1. Witness, Evidence, Meaning</h3>
+        <p>Complete the chart to show how Turtle builds her case.</p>
+        <div className="chapter-focus-grid">
+          <p><strong>Chris</strong><br />Saw ______ enter the Westing house.</p>
+          <p><strong>Otis</strong><br />Reveals that he is a private ______.</p>
+          <p><strong>Denton</strong><br />Says Sandy probably had a ______ attack.</p>
+          <p><strong>Sydelle&apos;s notes</strong><br />The will says the winner finds the ______.</p>
+        </div>
+        <p><strong>How does one witness help confirm or question another witness&apos;s information?</strong></p><div className="writing-lines" />
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter26ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><div className="writing-lines" /></li>)}</ol>
+        <h3>3. Social Critical Thinking · Forgiveness and Responsibility</h3>
+        <p>Madame Hoo returns the things she stole because she wanted money to return to China. Should the group forgive her completely, require her to repair the harm, or do both? Explain.</p>
+        <p className="sentence-frame">Madame Hoo&apos;s reason helps us understand ___. However, stealing caused ___. The group should ___ because ___.</p><div className="writing-lines long" />
+        <h3>Simpler Question</h3><p>Why does the group forgive Madame Hoo after she returns the stolen things?</p>
+      </> : <>
+        <h3>Part A · Short Answers</h3>
+        <ol className="question-list short-list chapter10-homework">{chapter26Homework.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><div className="writing-lines" /></li>)}</ol>
+        <h3 className="chapter10-quiz-heading">Part B · Five-Choice Quiz</h3>
+        <ol className="question-list chapter10-quiz-list">{chapter26Quiz.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><ol className="choice-list">{item.a.map((choice, j) => <li key={choice}><span className="choice-label">{String.fromCharCode(65 + j)}.</span>{choice}</li>)}</ol></li>)}</ol>
+      </>}
+    </section>
+    <section className={`chapter16-answers teacher-key ${isClass ? "chapter11-answer-sheet" : "chapter10-answer-page chapter12-homework-answers"}`}>
+      <span>TEACHER / ANSWER PAGE · THE WESTING GAME · CHAPTER 26</span><h2>{isClass ? "Class Material · Plot Support & Answers" : "Homework & Quiz Answers"}</h2>
+      {isClass ? <>
+        <h3>Quick Plot Support</h3>
+        <p>Judge Ford turns her apartment into a mock court. Turtle acts as the lawyer and tries to prove that Crow did not murder Westing or Sandy. Chris identifies Dr. Sikes as the limping person at the mansion. Otis reveals that he is a private investigator who worked for Westing, Barney Northrup, and Judge Ford. Denton says Westing&apos;s body could have been a wax dummy and Sandy probably died from a heart attack; lemon juice could not have poisoned him. Sydelle&apos;s notes show that the will&apos;s sentence ends with “finds the,” and the next section begins “FOURTH.” Madame Hoo returns the stolen items and is forgiven. Turtle argues that Westing was alive as Sandy when the will was read and that no murder occurred. She privately realizes that Windy Windkloppel used four identities, but she keeps the fourth one secret.</p>
+        <h3>1. Evidence Chart · Answers</h3>
+        <div className="chapter-focus-grid">
+          <p><strong>Chris</strong><br />Dr. Sikes</p>
+          <p><strong>Otis</strong><br />investigator</p>
+          <p><strong>Denton</strong><br />heart</p>
+          <p><strong>Sydelle&apos;s notes</strong><br />fourth</p>
+        </div>
+        <p><strong>Sample response:</strong></p><p className="teacher-inline-answer">Chris connects Dr. Sikes to the mansion, while Otis explains that Sikes was Westing&apos;s friend. Together, the two statements make Sikes&apos;s presence more meaningful than either statement alone.</p>
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter26ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><p className="teacher-inline-answer"><strong>Sample answer:</strong> {item.answer}</p></li>)}</ol>
+        <h3>3. Social Critical Thinking · Sample Answer</h3>
+        <p className="teacher-inline-answer">The group can forgive Madame Hoo while still recognizing that stealing caused harm. Returning the items is an important first step. A fair response combines empathy for her situation with responsibility for repairing the damage.</p>
+        <h3>Simpler Question · Answer</h3><p className="teacher-inline-answer">She returns the things and explains that she wanted to go home to China. The group understands her loneliness and sees that she is trying to correct her mistake.</p>
+        <p className="instructions">Teacher note: Stop at Chapter 26. Let students identify that Turtle is searching for a fourth identity, but do not reveal the identity or the final outcome of the game.</p>
+      </> : <>
+        <h3>Part A · Sample Answers</h3><ol className="chapter12-homework-pairs">{chapter26Homework.map(item => <li key={item.q}><strong>{item.q}</strong><span>{item.answer}</span></li>)}</ol>
+        <h3>Part B · Key &amp; Explanations</h3><ol className="chapter12-homework-pairs">{chapter26Quiz.map(item => <li key={item.q}><strong>{item.q}</strong><ol className="choice-list">{item.a.map((choice, j) => <li key={choice}>{String.fromCharCode(65 + j)}. {choice}</li>)}</ol><strong>Answer: {item.answer}. {item.a[item.answer.charCodeAt(0) - 65]}</strong><span>{item.note}</span></li>)}</ol>
+      </>}
+    </section>
+  </section>;
+}
+
+const chapter27Vocabulary = [
+  ["arrogance", "the belief that you are better or more important than others", "오만, 거만함"],
+  ["bequeath", "to leave money or property to someone in a will", "유언으로 물려주다"],
+  ["deed", "a legal document that shows ownership of property", "소유권 증서"],
+  ["forfeited", "lost or gave up something as a penalty", "벌로 빼앗긴, 포기한"],
+  ["vengeful", "wanting to punish someone for a past wrong", "복수심에 찬"],
+  ["smoldering", "burning slowly with smoke but little or no flame", "연기를 내며 서서히 타는"],
+  ["charred", "burned until the surface became black", "검게 탄"],
+  ["turret", "a small tower on the top or corner of a building", "작은 탑, 포탑"],
+  ["mimicked", "copied another person's words, voice, or actions", "흉내 냈다"],
+  ["inlaid", "decorated with pieces of another material set into a surface", "상감 장식한"],
+] as const;
+
+const chapter27Homework = [
+  { q: "Why is Crow allowed to return to Sunset Towers?", answer: "The coroner reports that Sandy died from a heart attack, not poison. Crow is therefore declared innocent and released." },
+  { q: "What does the final page of the will give to the heirs and to Crow?", answer: "The heirs receive equal shares of the deed to Sunset Towers. Crow receives three ten-thousand-dollar checks, for a total of thirty thousand dollars." },
+  { q: "Why do the heirs not receive the two hundred million dollars?", answer: "Judge Ford explains that they lost the Westing game because they did not name the correct answer. The will does not award them the promised fortune." },
+  { q: "What happens to the Westing mansion during the fireworks?", answer: "Fireworks rise from the mansion and create a large display. By the end, the mansion has burned to the ground." },
+  { q: "How does Turtle find and recognize the fourth identity?", answer: "She connects Westing, Northrup, and McSouthers with west, north, and south. She finds Julian Eastman on Sunrise Lane, notices his limp and crooked smile, and greets him as Sandy." },
+] as const;
+
+const chapter27ClassQuestions = [
+  { q: "Why does Flora remind the heirs to think about what they have gained?", answer: "The heirs focus on the money they did not win. Flora helps them notice the relationships, knowledge, and shared ownership they gained during the game." },
+  { q: "What might the burning Westing mansion symbolize?", answer: "It can represent the end of Sam Westing's old life and the end of the game. The fire clears away the past while Turtle moves toward a new identity and a new beginning." },
+  { q: "Why does Turtle continue searching after Judge Ford says the heirs lost?", answer: "Turtle understands that the word FOURTH is still an unsolved clue. She values solving the puzzle and finding Sandy more than simply accepting the group's conclusion." },
+] as const;
+
+const chapter27Quiz = [
+  { q: "Why is Crow declared innocent?", a: ["The clues disappear", "Sandy died from a heart attack", "Turtle confesses", "Plum changes the will", "Otis pays the sheriff"], answer: "B", note: "The coroner determines that Sandy died of a heart attack rather than poison, so there was no murder to charge Crow with." },
+  { q: "What property do all the heirs receive together?", a: ["The Westing mansion", "The paper mill", "Sunset Towers", "Judge Ford's apartment", "The Hoo restaurant"], answer: "C", note: "The final will gives the heirs equal shares of the deed to Sunset Towers." },
+  { q: "How much money does Crow receive?", a: ["Ten thousand dollars", "Twenty thousand dollars", "Thirty thousand dollars", "One million dollars", "Two hundred million dollars"], answer: "C", note: "Crow receives three ten-thousand-dollar checks, totaling thirty thousand dollars." },
+  { q: "What happens after the fireworks display?", a: ["Sunset Towers closes", "The Westing house burns down", "Turtle leaves town", "The paper mill explodes", "Crow returns to jail"], answer: "B", note: "The fireworks come from the Westing mansion, which is burned to the ground by the end of the display." },
+  { q: "Who is the fourth identity Turtle discovers?", a: ["Dr. Sikes", "E. J. Plum", "Julian Eastman", "Denton Deere", "Otis Amber"], answer: "C", note: "Eastman supplies the missing east direction after Westing, Northrup, and McSouthers supply west, north, and south." },
+] as const;
+
+function Chapter27Material({ kind }: { kind: string }) {
+  const isClass = kind === "Ch27 Class Material";
+  return <section className={`full-material chapter16-material ${isClass ? "chapter12-class-material" : "chapter10-homework-material"}`} id="selected-material">
+    <div className="material-title-row"><div><span>THE WESTING GAME · CHAPTER 27 · A HAPPY FOURTH</span><h2>{isClass ? "Class Material" : "Homework & Quiz"}</h2></div><button onClick={() => printCurrentPage()}>Print Both Pages</button></div>
+    <Chapter16PrintButtons />
+    <section className={`chapter16-student ${isClass ? "chapter11-class-sheet" : "chapter10-student-page"}`}>
+      <h3 className="chapter16-page-label">Chapter 27 · {isClass ? "Class Material" : "Homework & Quiz"}</h3>
+      <div className="student-info"><span>Name: ________________________</span><span>Date: ________________</span></div>
+      <p className="instructions">Use only Chapter 27. Give a chapter detail to support each answer.</p>
+      {isClass ? <>
+        <ChapterSummary chapter={27} />
+        <h3>1. Final Will · Result and Meaning</h3>
+        <p>Complete the chart with information from the final page of the will.</p>
+        <div className="chapter-focus-grid">
+          <p><strong>All heirs</strong><br />Equal shares of the deed to ______.</p>
+          <p><strong>Crow</strong><br />Receives $______ in game checks.</p>
+          <p><strong>Large fortune</strong><br />The heirs do not receive it because they ______.</p>
+          <p><strong>Final wish</strong><br />Happy birthday to Crow and happy ______ to everyone.</p>
+        </div>
+        <p><strong>How is the final will both a reward and a disappointment?</strong></p><div className="writing-lines" />
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter27ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><div className="writing-lines" /></li>)}</ol>
+        <h3>3. Social Critical Thinking · Fairness and Trust</h3>
+        <p>Westing promised a large prize, but the heirs receive a different kind of reward. Is a game fair if the game-maker hides the real goal? Explain how rules, trust, and learning should be balanced.</p>
+        <p className="sentence-frame">The game is fair / unfair because ___. The heirs expected ___. However, they gained ___. A fair game-maker should ___.</p><div className="writing-lines long" />
+        <h3>Simpler Question</h3><p>How does Turtle know that Julian Eastman is also Sandy?</p>
+      </> : <>
+        <h3>Part A · Short Answers</h3>
+        <ol className="question-list short-list chapter10-homework">{chapter27Homework.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><div className="writing-lines" /></li>)}</ol>
+        <h3 className="chapter10-quiz-heading">Part B · Five-Choice Quiz</h3>
+        <ol className="question-list chapter10-quiz-list">{chapter27Quiz.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><ol className="choice-list">{item.a.map((choice, j) => <li key={choice}><span className="choice-label">{String.fromCharCode(65 + j)}.</span>{choice}</li>)}</ol></li>)}</ol>
+      </>}
+    </section>
+    <section className={`chapter16-answers teacher-key ${isClass ? "chapter11-answer-sheet" : "chapter10-answer-page chapter12-homework-answers"}`}>
+      <span>TEACHER / ANSWER PAGE · THE WESTING GAME · CHAPTER 27</span><h2>{isClass ? "Class Material · Plot Support & Answers" : "Homework & Quiz Answers"}</h2>
+      {isClass ? <>
+        <h3>Quick Plot Support</h3>
+        <p>Crow returns after the coroner decides that Sandy died from a heart attack, not poison. Ed Plum gives Judge Ford the final page of Westing&apos;s will. The heirs receive equal shares of Sunset Towers, and Crow receives thirty thousand dollars. Judge Ford says the heirs lost the game, so they do not receive the two hundred million dollars. Fireworks rise from the Westing mansion, which burns to the ground. The next morning, Turtle follows the four-direction pattern in Westing&apos;s identities. She visits Julian Eastman, recognizes Sandy&apos;s limp and smile, and announces that she won.</p>
+        <h3>1. Final Will · Answers</h3>
+        <div className="chapter-focus-grid">
+          <p><strong>All heirs</strong><br />Sunset Towers</p>
+          <p><strong>Crow</strong><br />$30,000</p>
+          <p><strong>Large fortune</strong><br />lost the game</p>
+          <p><strong>Final wish</strong><br />Fourth of July</p>
+        </div>
+        <p><strong>Sample response:</strong></p><p className="teacher-inline-answer">The will rewards the heirs with shared property and gives Crow money, but it disappoints them because no one receives the promised fortune. It changes the meaning of winning from getting rich to understanding the game and one another.</p>
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter27ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><p className="teacher-inline-answer"><strong>Sample answer:</strong> {item.answer}</p></li>)}</ol>
+        <h3>3. Social Critical Thinking · Sample Answer</h3>
+        <p className="teacher-inline-answer">The hidden goal makes the game exciting, but it also weakens trust because the heirs expected a clear chance to win money. A fair game-maker may include surprises, but the basic rules and rewards should not mislead the players. Learning and new relationships are valuable, yet they do not completely replace honest expectations.</p>
+        <h3>Simpler Question · Answer</h3><p className="teacher-inline-answer">Turtle connects the four directions in the names: Westing, Northrup, McSouthers, and Eastman. Eastman also has Sandy&apos;s limp and crooked smile, so Turtle recognizes him.</p>
+        <p className="instructions">Teacher note: Stop at Chapter 27. Discuss Turtle&apos;s discovery, but do not reveal the characters&apos; later lives or the final chapters.</p>
+      </> : <>
+        <h3>Part A · Sample Answers</h3><ol className="chapter12-homework-pairs">{chapter27Homework.map(item => <li key={item.q}><strong>{item.q}</strong><span>{item.answer}</span></li>)}</ol>
+        <h3>Part B · Key &amp; Explanations</h3><ol className="chapter12-homework-pairs">{chapter27Quiz.map(item => <li key={item.q}><strong>{item.q}</strong><ol className="choice-list">{item.a.map((choice, j) => <li key={choice}>{String.fromCharCode(65 + j)}. {choice}</li>)}</ol><strong>Answer: {item.answer}. {item.a[item.answer.charCodeAt(0) - 65]}</strong><span>{item.note}</span></li>)}</ol>
+      </>}
+    </section>
+  </section>;
+}
+
 function Chapter12Material({ kind }: { kind: string }) {
   const section = kind.replace("Ch12 ", "");
   return (
@@ -4591,6 +4805,8 @@ const westingVocabularyPacks = {
   23: { label: "CHAPTER 23 · STRANGE ANSWERS", words: chapter23Vocabulary, question: <>Why might a <strong>derisive</strong> reaction be unfair when another team gives an unexpected answer? Use Chapter 23 and explain in 2–3 sentences.</> },
   24: { label: "CHAPTER 24 · WRONG ALL WRONG", words: chapter24Vocabulary, question: <>Why should the heirs avoid using a clue to <strong>condemn</strong> Crow when they still lack proof? Use Chapter 24 and explain in 2–3 sentences.</> },
   25: { label: "CHAPTER 25 · WESTING'S WAKE", words: chapter25Vocabulary, question: <>Why should Turtle listen to her <strong>conscience</strong> and test her theory before naming a <strong>culprit</strong>? Use Chapter 25 and explain in 2–3 sentences.</> },
+  26: { label: "CHAPTER 26 · TURTLE'S TRIAL", words: chapter26Vocabulary, question: <>How can a careful <strong>stenographer</strong> help a lawyer notice a <strong>flaw</strong> in an argument? Use Chapter 26 and explain in 2–3 sentences.</> },
+  27: { label: "CHAPTER 27 · A HAPPY FOURTH", words: chapter27Vocabulary, question: <>Why might a <strong>deed</strong> be a meaningful gift even when the heirs expected Westing to <strong>bequeath</strong> a larger fortune? Use Chapter 27 and explain in 2–3 sentences.</> },
 } as const;
 
 type WestingVocabularyChapter = keyof typeof westingVocabularyPacks;
@@ -4916,8 +5132,8 @@ export default function Home() {
             const resource = siteResources.find((item) => item.contentKey === `Seventh Grade ${kind}`);
             if (resource) { setSubcategory("All"); setQuery(""); openResource(resource); }
           }}
-        /> : previewResource.contentKey?.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25) Vocabulary Pack$/) ? <WestingVocabularyMaterial chapter={Number(previewResource.contentKey.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25)/)?.[1]) as WestingVocabularyChapter} /> : lemonadeChapter && lemonadeResource ? <LemonadeWorksheet key={previewResource.contentKey} material={lemonadeChapter}
-          kind={lemonadeResource[2] as WorksheetKind} onPrint={value => printCurrentPage({ key: "printSeventhGrade", value })} /> : previewResource.contentKey?.startsWith("Ch7 ") ? <Chapter7Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch9 ") ? <Chapter9Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch10 ") ? <Chapter10Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch11 ") ? <Chapter11Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch12 ") ? <Chapter12Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch13 ") ? <Chapter13Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch14 ") ? <Chapter14Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch25 ") ? <Chapter25Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch24 ") ? <Chapter24Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch23 ") ? <Chapter23Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch22 ") ? <Chapter22Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch21 ") ? <Chapter21Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch20 ") ? <Chapter20Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch19 ") ? <Chapter19Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch18 ") ? <Chapter18Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch17 ") ? <Chapter17Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch16 ") ? <Chapter16Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch15 ") ? <Chapter15Material kind={previewResource.contentKey} /> : <LiteratureMaterial kind={previewResource.contentKey ?? previewResource.subcategory} />)}
+        /> : previewResource.contentKey?.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27) Vocabulary Pack$/) ? <WestingVocabularyMaterial chapter={Number(previewResource.contentKey.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27)/)?.[1]) as WestingVocabularyChapter} /> : lemonadeChapter && lemonadeResource ? <LemonadeWorksheet key={previewResource.contentKey} material={lemonadeChapter}
+          kind={lemonadeResource[2] as WorksheetKind} onPrint={value => printCurrentPage({ key: "printSeventhGrade", value })} /> : previewResource.contentKey?.startsWith("Ch7 ") ? <Chapter7Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch9 ") ? <Chapter9Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch10 ") ? <Chapter10Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch11 ") ? <Chapter11Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch12 ") ? <Chapter12Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch13 ") ? <Chapter13Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch14 ") ? <Chapter14Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch27 ") ? <Chapter27Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch26 ") ? <Chapter26Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch25 ") ? <Chapter25Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch24 ") ? <Chapter24Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch23 ") ? <Chapter23Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch22 ") ? <Chapter22Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch21 ") ? <Chapter21Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch20 ") ? <Chapter20Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch19 ") ? <Chapter19Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch18 ") ? <Chapter18Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch17 ") ? <Chapter17Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch16 ") ? <Chapter16Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch15 ") ? <Chapter15Material kind={previewResource.contentKey} /> : <LiteratureMaterial kind={previewResource.contentKey ?? previewResource.subcategory} />)}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 1" && <><ToeflDay1Material /><ToeflDay1Test /><ToeflDay1Answers /></>}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 2" && <><AdvancedDayMaterial day={2} /><AdvancedDayTest day={2} /><AdvancedDayAnswers day={2} /></>}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 3" && <><AdvancedDayMaterial day={3} /><AdvancedDayTest day={3} /><AdvancedDayAnswers day={3} /></>}
