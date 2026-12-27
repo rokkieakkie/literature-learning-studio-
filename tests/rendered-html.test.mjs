@@ -51,6 +51,18 @@ test("renders chapter catalog without development metadata", async () => {
   assert.match(html, /The Westing Game · Chapter 25 Vocabulary/);
   assert.match(html, /The Westing Game · Chapter 25 Class Material/);
   assert.match(html, /The Westing Game · Chapter 25 Homework &amp; Quiz/);
+  assert.match(html, /The Westing Game · Chapter 26 Vocabulary/);
+  assert.match(html, /The Westing Game · Chapter 26 Class Material/);
+  assert.match(html, /The Westing Game · Chapter 26 Homework &amp; Quiz/);
+  assert.match(html, /The Westing Game · Chapter 27 Vocabulary/);
+  assert.match(html, /The Westing Game · Chapter 27 Class Material/);
+  assert.match(html, /The Westing Game · Chapter 27 Homework &amp; Quiz/);
+  assert.match(html, /The Westing Game · Chapter 28 Vocabulary/);
+  assert.match(html, /The Westing Game · Chapter 28 Class Material/);
+  assert.match(html, /The Westing Game · Chapter 28 Homework &amp; Quiz/);
+  assert.match(html, /The Westing Game · Chapter 29 Vocabulary/);
+  assert.match(html, /The Westing Game · Chapter 29 Class Material/);
+  assert.match(html, /The Westing Game · Chapter 29 Homework &amp; Quiz/);
   assert.doesNotMatch(html, developmentPreviewMeta);
   assert.match(html, /The Westing Game · Chapter 12 Vocabulary/);
   assert.match(html, /The Westing Game · Chapter 12 Class Material/);
