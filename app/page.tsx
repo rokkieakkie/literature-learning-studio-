@@ -113,6 +113,12 @@ const resources: Resource[] = [
   { catalog: "Literature", subcategory: "Vocabulary", title: "The Westing Game · Chapter 27 Vocabulary", detail: "Ten chapter study words with English definitions, Korean meanings, and a printable test", meta: "List + test", contentKey: "Ch27 Vocabulary Pack", accent: "coral" },
   { catalog: "Literature", subcategory: "Short Answer", title: "The Westing Game · Chapter 27 Class Material", detail: "A happy Fourth: the final will, a burning mansion, identity, fairness, and new beginnings", meta: "Student sheet + teacher page", contentKey: "Ch27 Class Material", accent: "gold" },
   { catalog: "Literature", subcategory: "Essay", title: "The Westing Game · Chapter 27 Homework & Quiz", detail: "Five short answers and five five-choice questions, with explanations on a separate page", meta: "Student page + teacher page", contentKey: "Ch27 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Vocabulary", title: "The Westing Game · Chapter 28 Vocabulary", detail: "Ten chapter study words with English definitions, Korean meanings, and a printable test", meta: "List + test", contentKey: "Ch28 Vocabulary Pack", accent: "coral" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Westing Game · Chapter 28 Class Material", detail: "And Then: new paths, paying help forward, personal choice, and community change", meta: "Student sheet + teacher page", contentKey: "Ch28 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Westing Game · Chapter 28 Homework & Quiz", detail: "Five short answers and five five-choice questions, with explanations on a separate page", meta: "Student page + teacher page", contentKey: "Ch28 Homework", accent: "green" },
+  { catalog: "Literature", subcategory: "Vocabulary", title: "The Westing Game · Chapter 29 Vocabulary", detail: "Ten chapter study words with English definitions, Korean meanings, and a printable test", meta: "List + test", contentKey: "Ch29 Vocabulary Pack", accent: "coral" },
+  { catalog: "Literature", subcategory: "Short Answer", title: "The Westing Game · Chapter 29 Class Material", detail: "Five Years Pass: a reunion, visible and private achievements, and how people change", meta: "Student sheet + teacher page", contentKey: "Ch29 Class Material", accent: "gold" },
+  { catalog: "Literature", subcategory: "Essay", title: "The Westing Game · Chapter 29 Homework & Quiz", detail: "Five short answers and five five-choice questions, with explanations on a separate page", meta: "Student page + teacher page", contentKey: "Ch29 Homework", accent: "green" },
   { catalog: "Literature", subcategory: "Reading", title: "An Honest Mistake · Reading", detail: "Karie is one spelling test away from winning a dictionary.", meta: "Karen Meissner", contentKey: "An Honest Mistake Reading", accent: "blue", shortStoryMaterial: "honest-mistake" },
   { catalog: "Literature", subcategory: "Reading", title: "After Twenty Years · Reading", detail: "Bob keeps a twenty-year-old promise to meet his friend Jimmy in New York.", meta: "O. Henry", contentKey: "After Twenty Years Reading", accent: "coral", shortStoryMaterial: "after-twenty" },
   { catalog: "Literature", subcategory: "Class Material", title: "After Twenty Years · Class Material", detail: "Critical thinking, creative writing, and social issues.", meta: "Worksheet + answer key", contentKey: "After Twenty Years Class Material", accent: "gold", shortStoryMaterial: "after-twenty-class" },
@@ -4609,6 +4615,194 @@ function Chapter27Material({ kind }: { kind: string }) {
   </section>;
 }
 
+const chapter28Vocabulary = [
+  ["draped", "covered or arranged with cloth in loose folds", "천을 늘어뜨려 덮은"],
+  ["heirloom", "an object kept in a family and passed to later generations", "가보"],
+  ["sobered", "became more serious, calm, or thoughtful", "정신을 차렸다, 진지해졌다"],
+  ["debt", "money owed or a duty to repay help", "빚, 갚아야 할 의무"],
+  ["tutor", "a private teacher who helps one student or a small group", "개인 교사"],
+  ["toting", "carrying something from one place to another", "들고 나르는"],
+  ["abacus", "a counting tool with beads that slide on rods", "주판"],
+  ["patent", "a legal right to be the only maker or seller of an invention", "특허"],
+  ["restaurateur", "a person who owns or manages a restaurant", "식당 경영자"],
+  ["renovated", "repaired and improved so that something is in good condition", "보수하고 새롭게 꾸민"],
+] as const;
+
+const chapter28Homework = [
+  { q: "How does Turtle continue her relationship with Julian Eastman?", answer: "She keeps his identity secret and visits his library every Saturday to play chess. She tells her family that she is simply going to the library." },
+  { q: "Who gets married, and how do the other heirs take part in the wedding?", answer: "Crow marries Otis Amber at Shin Hoo's restaurant. Jake gives away the bride, James Hoo is best man, Angela and Sydelle are bridesmaids, and Flora alters Angela's dress for Crow." },
+  { q: "How does Judge Ford plan to repay her debt to Sam Westing?", answer: "She plans to use money from her share of Sunset Towers to support Chris's education, just as Westing once paid for hers." },
+  { q: "What changes in Angela's life show that she is choosing her own future?", answer: "Angela returns Denton's engagement ring, goes back to college, and prepares for medical school. She chooses education and independence instead of a wedding she does not want." },
+  { q: "How do the Hoo family and their restaurant change?", answer: "Mr. Hoo's patented paper innersoles become successful, Madame Hoo helps with business, and Grace runs the restaurant as Hoo's on First, attracting customers with famous athletes." },
+] as const;
+
+const chapter28ClassQuestions = [
+  { q: "Why might Turtle keep Eastman's identity secret even after winning?", answer: "Keeping the secret protects Eastman's new life and allows Turtle to continue a private friendship with him. It also shows that solving the mystery matters more to her than public praise." },
+  { q: "How does Crow and Otis's wedding show that the heirs have become a community?", answer: "Many heirs take useful roles in the ceremony and celebrate together. People from the soup kitchen also attend, so the event joins different parts of their lives." },
+  { q: "Why is Angela's decision important to the theme of personal identity?", answer: "Angela stops living mainly through other people's plans for her. Returning the ring and preparing for medical school show that she is building an identity based on her own goals." },
+] as const;
+
+const chapter28Quiz = [
+  { q: "What does Turtle do every Saturday?", a: ["Works at the soup kitchen", "Plays chess with Julian Eastman", "Studies with Chris", "Helps at Hoo's restaurant", "Visits Judge Ford"], answer: "B", note: "Turtle secretly visits Eastman's library each Saturday and plays chess with him." },
+  { q: "Who gets married at Shin Hoo's restaurant?", a: ["Angela and Denton", "Sydelle and her boss", "Crow and Otis", "Grace and Jake", "Flora and James Hoo"], answer: "C", note: "The heirs gather at the restaurant to celebrate the wedding of Crow and Otis Amber." },
+  { q: "Whose education does Judge Ford decide to support?", a: ["Doug Hoo's", "Turtle Wexler's", "Theo Theodorakis's", "Chris Theodorakis's", "Angela Wexler's"], answer: "D", note: "Judge Ford pays forward Westing's help by using her money to support Chris's education." },
+  { q: "What does Angela do with Denton's engagement ring?", a: ["She sells it", "She gives it to Crow", "She returns it", "She hides it", "She gives it to Turtle"], answer: "C", note: "Angela returns the ring and chooses college and medical school instead of marriage." },
+  { q: "What is the new name of Grace's restaurant?", a: ["Sunset Café", "Hoo's on First", "The Westing House", "The Good Salvation Grill", "Crow's Kitchen"], answer: "B", note: "Grace takes over the restaurant and builds a successful sports-themed business called Hoo's on First." },
+] as const;
+
+function Chapter28Material({ kind }: { kind: string }) {
+  const isClass = kind === "Ch28 Class Material";
+  return <section className={`full-material chapter16-material ${isClass ? "chapter12-class-material" : "chapter10-homework-material"}`} id="selected-material">
+    <div className="material-title-row"><div><span>THE WESTING GAME · CHAPTER 28 · AND THEN...</span><h2>{isClass ? "Class Material" : "Homework & Quiz"}</h2></div><button onClick={() => printCurrentPage()}>Print Both Pages</button></div>
+    <Chapter16PrintButtons />
+    <section className={`chapter16-student ${isClass ? "chapter11-class-sheet" : "chapter10-student-page"}`}>
+      <h3 className="chapter16-page-label">Chapter 28 · {isClass ? "Class Material" : "Homework & Quiz"}</h3>
+      <div className="student-info"><span>Name: ________________________</span><span>Date: ________________</span></div>
+      <p className="instructions">Use only Chapter 28. Give a chapter detail to support each answer.</p>
+      {isClass ? <>
+        <ChapterSummary chapter={28} />
+        <h3>1. New Paths · Choice and Change</h3>
+        <p>Complete the chart to show how four characters move forward.</p>
+        <div className="chapter-focus-grid">
+          <p><strong>Turtle</strong><br />Visits ______ each Saturday and keeps his identity secret.</p>
+          <p><strong>Judge Ford</strong><br />Plans to support ______'s education.</p>
+          <p><strong>Angela</strong><br />Returns her ring and prepares for ______ school.</p>
+          <p><strong>Grace</strong><br />Runs the restaurant called ______.</p>
+        </div>
+        <p><strong>Which change shows the greatest personal growth? Explain with one chapter detail.</strong></p><div className="writing-lines" />
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter28ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><div className="writing-lines" /></li>)}</ol>
+        <h3>3. Social Critical Thinking · Paying Help Forward</h3>
+        <p>Westing paid for Judge Ford's education. Judge Ford later chooses to help Chris. When someone receives important help, should that person feel responsible for helping another person in the future? Explain.</p>
+        <p className="sentence-frame">Receiving help can ___. A person should / should not feel responsible because ___. Judge Ford shows ___. A fair way to pay help forward is ___.</p><div className="writing-lines long" />
+        <h3>Simpler Question</h3><p>Why does Angela return Denton's ring and go back to school?</p>
+      </> : <>
+        <h3>Part A · Short Answers</h3>
+        <ol className="question-list short-list chapter10-homework">{chapter28Homework.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><div className="writing-lines" /></li>)}</ol>
+        <h3 className="chapter10-quiz-heading">Part B · Five-Choice Quiz</h3>
+        <ol className="question-list chapter10-quiz-list">{chapter28Quiz.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><ol className="choice-list">{item.a.map((choice, j) => <li key={choice}><span className="choice-label">{String.fromCharCode(65 + j)}.</span>{choice}</li>)}</ol></li>)}</ol>
+      </>}
+    </section>
+    <section className={`chapter16-answers teacher-key ${isClass ? "chapter11-answer-sheet" : "chapter10-answer-page chapter12-homework-answers"}`}>
+      <span>TEACHER / ANSWER PAGE · THE WESTING GAME · CHAPTER 28</span><h2>{isClass ? "Class Material · Plot Support & Answers" : "Homework & Quiz Answers"}</h2>
+      {isClass ? <>
+        <h3>Quick Plot Support</h3>
+        <p>Turtle keeps Julian Eastman's identity secret and plays chess with him every Saturday. Crow and Otis marry at Shin Hoo's restaurant, with the heirs helping in the ceremony. Judge Ford accepts that she may never solve the game, but she plans to support Chris's education as Westing once supported hers. Mr. Hoo's patented innersoles succeed, Madame Hoo becomes more active in business, and Grace runs Hoo's on First. Angela returns Denton's ring, goes back to college, and prepares for medical school. Crow and Otis live above their renovated soup kitchen, which serves better food to people in need.</p>
+        <h3>1. New Paths · Answers</h3>
+        <div className="chapter-focus-grid">
+          <p><strong>Turtle</strong><br />Julian Eastman</p>
+          <p><strong>Judge Ford</strong><br />Chris</p>
+          <p><strong>Angela</strong><br />medical</p>
+          <p><strong>Grace</strong><br />Hoo's on First</p>
+        </div>
+        <p><strong>Sample response:</strong></p><p className="teacher-inline-answer">Angela's change shows strong personal growth. She returns an engagement ring connected to other people's expectations and chooses the difficult path toward medical school because it is her own goal.</p>
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter28ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><p className="teacher-inline-answer"><strong>Sample answer:</strong> {item.answer}</p></li>)}</ol>
+        <h3>3. Social Critical Thinking · Sample Answer</h3>
+        <p className="teacher-inline-answer">Help should not create a forced debt, but it can inspire responsibility. Judge Ford honors Westing's support by giving Chris a similar opportunity instead of trying to repay Westing directly. Paying help forward is fair when it is voluntary and respects what the next person actually needs.</p>
+        <h3>Simpler Question · Answer</h3><p className="teacher-inline-answer">Angela understands that she does not want the planned marriage. She returns the ring so she can choose her own future and work toward becoming a doctor.</p>
+        <p className="instructions">Teacher note: Stop at Chapter 28. Discuss the characters' new directions, but do not reveal the five-year time jump or the novel's final outcomes.</p>
+      </> : <>
+        <h3>Part A · Sample Answers</h3><ol className="chapter12-homework-pairs">{chapter28Homework.map(item => <li key={item.q}><strong>{item.q}</strong><span>{item.answer}</span></li>)}</ol>
+        <h3>Part B · Key &amp; Explanations</h3><ol className="chapter12-homework-pairs">{chapter28Quiz.map(item => <li key={item.q}><strong>{item.q}</strong><ol className="choice-list">{item.a.map((choice, j) => <li key={choice}>{String.fromCharCode(65 + j)}. {choice}</li>)}</ol><strong>Answer: {item.answer}. {item.a[item.answer.charCodeAt(0) - 65]}</strong><span>{item.note}</span></li>)}</ol>
+      </>}
+    </section>
+  </section>;
+}
+
+const chapter29Vocabulary = [
+  ["lakefront", "the land directly beside a lake", "호숫가"],
+  ["victory", "success in a game or competition", "승리"],
+  ["record", "the best result achieved so far in an activity", "최고 기록"],
+  ["cub reporter", "a reporter who is new to the job", "신참 기자"],
+  ["fiancé", "a man who is engaged to be married", "약혼자"],
+  ["federal", "connected with the national government", "연방의"],
+  ["birdwatching", "watching wild birds as a hobby", "탐조, 야생 조류 관찰"],
+  ["chain", "a group of stores or restaurants run by the same business", "체인점, 연쇄점"],
+  ["cater", "provide and often serve food at an event", "행사 음식을 준비해 제공하다"],
+  ["radiant", "looking very happy and bright", "환하게 빛나는"],
+] as const;
+
+const chapter29Homework = [
+  { q: "Where do the heirs meet again, and what are they celebrating?", answer: "They gather at the Hoos' new home by the lake to celebrate Doug's Olympic victory." },
+  { q: "How is Theo's new job connected to Doug's success?", answer: "Theo is a beginning reporter. He helps with a newspaper story about Doug's Olympic achievement." },
+  { q: "What has changed in Chris's life? Give two details.", answer: "Chris now speaks clearly and introduces his girlfriend to Judge Ford. The two of them plan a birdwatching trip. Accept any two supported details." },
+  { q: "How has Grace's restaurant business grown?", answer: "Grace now owns a chain of five restaurants rather than running only one." },
+  { q: "What did Turtle achieve earlier that day? Who knows about it at the party?", answer: "Turtle beat her chess teacher for the first time. The other guests do not know about her win." },
+] as const;
+
+const chapter29ClassQuestions = [
+  { q: "Doug and Turtle both win at something. How do other people find out about each win?", answer: "Doug's Olympic win is reported in the news and celebrated at the party. The other guests do not know about Turtle's first chess win against her teacher." },
+  { q: "Theo once wanted to write. How does his work in this chapter show progress toward that goal?", answer: "He is a new reporter who helps tell the story of Doug's victory. He is starting to write for real readers, even though he is still learning the job." },
+  { q: "The story jumps ahead five years. What does the party let us learn quickly about the heirs?", answer: "The gathering lets readers see many changes in one scene. For example, Grace now owns five restaurants, and Theo is working as a reporter." },
+] as const;
+
+const chapter29Quiz = [
+  { q: "Why do the Hoos give a party?", a: ["To open Grace's first restaurant", "To announce a new Westing game", "To celebrate Doug's Olympic victory", "To welcome Theo home from college", "To celebrate Turtle's chess win"], answer: "C", note: "Doug's Olympic achievement brings the heirs together at the Hoos' home." },
+  { q: "What work does Theo do five years later?", a: ["He works as a reporter.", "He runs a restaurant.", "He coaches runners.", "He teaches chess.", "He works as a judge."], answer: "A", note: "Theo is a cub reporter, or a journalist who is new to the job." },
+  { q: "What do Chris and his girlfriend plan to do?", a: ["Open a café", "Watch Doug run another race", "Interview Judge Ford", "Enter a chess tournament", "Go on a birdwatching trip"], answer: "E", note: "They tell Judge Ford about a trip focused on watching birds." },
+  { q: "Who is the young woman Theo does not recognize?", a: ["Sunny Hoo", "Turtle Wexler", "Sydelle Pulaski", "Angela Wexler", "Flora Baumbach"], answer: "B", note: "The woman talking to Flora is Turtle, now eighteen and known as T.R. Wexler." },
+  { q: "Which achievement is private at the party?", a: ["Doug's Olympic victory", "Theo's work on the sports story", "Grace's restaurant expansion", "Turtle's first chess win against her teacher", "Judge Ford's new court position"], answer: "D", note: "The reader learns about the chess win, but the other guests do not." },
+] as const;
+
+function Chapter29Material({ kind }: { kind: string }) {
+  const isClass = kind === "Ch29 Class Material";
+  return <section className={`full-material chapter16-material ${isClass ? "chapter12-class-material" : "chapter10-homework-material"}`} id="selected-material">
+    <div className="material-title-row"><div><span>THE WESTING GAME · CHAPTER 29 · FIVE YEARS PASS</span><h2>{isClass ? "Class Material" : "Homework & Quiz"}</h2></div><button onClick={() => printCurrentPage()}>Print Both Pages</button></div>
+    <Chapter16PrintButtons />
+    <section className={`chapter16-student ${isClass ? "chapter11-class-sheet" : "chapter10-student-page"}`}>
+      <h3 className="chapter16-page-label">Chapter 29 · {isClass ? "Class Material" : "Homework & Quiz"}</h3>
+      <div className="student-info"><span>Name: ________________________</span><span>Date: ________________</span></div>
+      <p className="instructions">Use only Chapter 29. Support your written answers with a detail from the chapter.</p>
+      {isClass ? <>
+        <ChapterSummary chapter={29} />
+        <h3>1. Five Years Later · What Changed?</h3>
+        <p>Complete the chart in a few words.</p>
+        <div className="chapter-focus-grid">
+          <p><strong>Doug</strong><br />Wins a medal at ______.</p>
+          <p><strong>Theo</strong><br />Works as a ______.</p>
+          <p><strong>Grace</strong><br />Owns ______ restaurants.</p>
+          <p><strong>Turtle</strong><br />Beats her teacher at ______.</p>
+        </div>
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter29ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><div className="writing-lines" /></li>)}</ol>
+        <h3>3. Social Critical Thinking · Who Gets Noticed?</h3>
+        <p>Doug's win makes the news, but Turtle's win stays private. What is one way a school could recognize quiet progress without putting students on the spot? Explain your idea in 3–5 sentences and connect it to one of the two wins.</p>
+        <p className="sentence-frame">People notice Doug's win because ___. Turtle's win matters even though ___. A school could recognize quiet progress by ___.</p><div className="writing-lines long" />
+        <h3>Simpler Question</h3><p>What did Doug win? What game did Turtle win? Write one sentence about each person.</p>
+      </> : <>
+        <h3>Part A · Short Answers</h3>
+        <ol className="question-list short-list chapter10-homework">{chapter29Homework.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><div className="writing-lines" /></li>)}</ol>
+        <h3 className="chapter10-quiz-heading">Part B · Five-Choice Quiz</h3>
+        <ol className="question-list chapter10-quiz-list">{chapter29Quiz.map((item, i) => <li key={item.q}><h3><span className="question-number">{i + 1}.</span>{item.q}</h3><ol className="choice-list">{item.a.map((choice, j) => <li key={choice}><span className="choice-label">{String.fromCharCode(65 + j)}.</span>{choice}</li>)}</ol></li>)}</ol>
+      </>}
+    </section>
+    <section className={`chapter16-answers teacher-key ${isClass ? "chapter11-answer-sheet" : "chapter10-answer-page chapter12-homework-answers"}`}>
+      <span>TEACHER / ANSWER PAGE · THE WESTING GAME · CHAPTER 29</span><h2>{isClass ? "Class Material · Plot Support & Answers" : "Homework & Quiz Answers"}</h2>
+      {isClass ? <>
+        <h3>Quick Plot Support</h3>
+        <p>Five years after the game, the heirs reunite at the Hoos' lakefront home to celebrate Doug's Olympic victory. Theo helps cover the win as a new reporter. Chris speaks clearly and is planning a birdwatching trip with his girlfriend. Judge Ford serves on a federal appeals court, and Grace runs five restaurants. Theo does not recognize eighteen-year-old Turtle, now called T.R. Earlier that day, she beat her chess teacher for the first time. Her victory, unlike Doug's, is not announced at the party.</p>
+        <h3>1. Five Years Later · Answers</h3>
+        <div className="chapter-focus-grid">
+          <p><strong>Doug</strong><br />the Olympics</p>
+          <p><strong>Theo</strong><br />reporter</p>
+          <p><strong>Grace</strong><br />five</p>
+          <p><strong>Turtle</strong><br />chess</p>
+        </div>
+        <h3>2. Read, Infer, Explain</h3>
+        <ol className="question-list short-list">{chapter29ClassQuestions.map((item, i) => <li key={item.q}><strong>{i + 1}. {item.q}</strong><p className="teacher-inline-answer"><strong>Sample answer:</strong> {item.answer}</p></li>)}</ol>
+        <h3>3. Social Critical Thinking · Sample Answer</h3>
+        <p className="teacher-inline-answer">A teacher could give a student a short private note that names a skill they have improved. Turtle's first win shows how much she has learned, even though the party guests do not know about it. Private encouragement can recognize that kind of progress without making someone share it.</p>
+        <h3>Simpler Question · Answer</h3><p className="teacher-inline-answer">Doug won an Olympic medal. Turtle won a game of chess against her teacher.</p>
+        <p className="instructions">Teacher note: A time jump skips ahead in the story. Ask students what the party lets them learn without narrating all five years. Stop before Chapter 30.</p>
+      </> : <>
+        <h3>Part A · Sample Answers</h3><ol className="chapter12-homework-pairs">{chapter29Homework.map(item => <li key={item.q}><strong>{item.q}</strong><span>{item.answer}</span></li>)}</ol>
+        <h3>Part B · Key &amp; Explanations</h3><ol className="chapter12-homework-pairs">{chapter29Quiz.map(item => <li key={item.q}><strong>{item.q}</strong><strong>Answer: {item.answer}. {item.a[item.answer.charCodeAt(0) - 65]}</strong><span>{item.note}</span></li>)}</ol>
+      </>}
+    </section>
+  </section>;
+}
+
 function Chapter12Material({ kind }: { kind: string }) {
   const section = kind.replace("Ch12 ", "");
   return (
@@ -4807,6 +5001,8 @@ const westingVocabularyPacks = {
   25: { label: "CHAPTER 25 · WESTING'S WAKE", words: chapter25Vocabulary, question: <>Why should Turtle listen to her <strong>conscience</strong> and test her theory before naming a <strong>culprit</strong>? Use Chapter 25 and explain in 2–3 sentences.</> },
   26: { label: "CHAPTER 26 · TURTLE'S TRIAL", words: chapter26Vocabulary, question: <>How can a careful <strong>stenographer</strong> help a lawyer notice a <strong>flaw</strong> in an argument? Use Chapter 26 and explain in 2–3 sentences.</> },
   27: { label: "CHAPTER 27 · A HAPPY FOURTH", words: chapter27Vocabulary, question: <>Why might a <strong>deed</strong> be a meaningful gift even when the heirs expected Westing to <strong>bequeath</strong> a larger fortune? Use Chapter 27 and explain in 2–3 sentences.</> },
+  28: { label: "CHAPTER 28 · AND THEN...", words: chapter28Vocabulary, question: <>How does Judge Ford turn a <strong>debt</strong> of gratitude into support from a <strong>tutor</strong> and a new educational opportunity? Use Chapter 28 and explain in 2–3 sentences.</> },
+  29: { label: "CHAPTER 29 · FIVE YEARS PASS", words: chapter29Vocabulary, question: <>How does the <strong>cub reporter</strong> help others learn about Doug's <strong>victory</strong>? Use both terms in 2–3 sentences.</> },
 } as const;
 
 type WestingVocabularyChapter = keyof typeof westingVocabularyPacks;
@@ -5132,8 +5328,8 @@ export default function Home() {
             const resource = siteResources.find((item) => item.contentKey === `Seventh Grade ${kind}`);
             if (resource) { setSubcategory("All"); setQuery(""); openResource(resource); }
           }}
-        /> : previewResource.contentKey?.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27) Vocabulary Pack$/) ? <WestingVocabularyMaterial chapter={Number(previewResource.contentKey.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27)/)?.[1]) as WestingVocabularyChapter} /> : lemonadeChapter && lemonadeResource ? <LemonadeWorksheet key={previewResource.contentKey} material={lemonadeChapter}
-          kind={lemonadeResource[2] as WorksheetKind} onPrint={value => printCurrentPage({ key: "printSeventhGrade", value })} /> : previewResource.contentKey?.startsWith("Ch7 ") ? <Chapter7Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch9 ") ? <Chapter9Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch10 ") ? <Chapter10Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch11 ") ? <Chapter11Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch12 ") ? <Chapter12Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch13 ") ? <Chapter13Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch14 ") ? <Chapter14Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch27 ") ? <Chapter27Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch26 ") ? <Chapter26Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch25 ") ? <Chapter25Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch24 ") ? <Chapter24Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch23 ") ? <Chapter23Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch22 ") ? <Chapter22Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch21 ") ? <Chapter21Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch20 ") ? <Chapter20Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch19 ") ? <Chapter19Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch18 ") ? <Chapter18Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch17 ") ? <Chapter17Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch16 ") ? <Chapter16Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch15 ") ? <Chapter15Material kind={previewResource.contentKey} /> : <LiteratureMaterial kind={previewResource.contentKey ?? previewResource.subcategory} />)}
+        /> : previewResource.contentKey?.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29) Vocabulary Pack$/) ? <WestingVocabularyMaterial chapter={Number(previewResource.contentKey.match(/^Ch(7|8|9|10|11|12|13|14|15|16|17|18|19|20|21|22|23|24|25|26|27|28|29)/)?.[1]) as WestingVocabularyChapter} /> : lemonadeChapter && lemonadeResource ? <LemonadeWorksheet key={previewResource.contentKey} material={lemonadeChapter}
+          kind={lemonadeResource[2] as WorksheetKind} onPrint={value => printCurrentPage({ key: "printSeventhGrade", value })} /> : previewResource.contentKey?.startsWith("Ch7 ") ? <Chapter7Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch9 ") ? <Chapter9Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch10 ") ? <Chapter10Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch11 ") ? <Chapter11Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch12 ") ? <Chapter12Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch13 ") ? <Chapter13Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch14 ") ? <Chapter14Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch29 ") ? <Chapter29Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch28 ") ? <Chapter28Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch27 ") ? <Chapter27Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch26 ") ? <Chapter26Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch25 ") ? <Chapter25Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch24 ") ? <Chapter24Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch23 ") ? <Chapter23Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch22 ") ? <Chapter22Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch21 ") ? <Chapter21Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch20 ") ? <Chapter20Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch19 ") ? <Chapter19Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch18 ") ? <Chapter18Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch17 ") ? <Chapter17Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch16 ") ? <Chapter16Material kind={previewResource.contentKey} /> : previewResource.contentKey?.startsWith("Ch15 ") ? <Chapter15Material kind={previewResource.contentKey} /> : <LiteratureMaterial kind={previewResource.contentKey ?? previewResource.subcategory} />)}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 1" && <><ToeflDay1Material /><ToeflDay1Test /><ToeflDay1Answers /></>}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 2" && <><AdvancedDayMaterial day={2} /><AdvancedDayTest day={2} /><AdvancedDayAnswers day={2} /></>}
         {visibleResources.length > 0 && previewResource.contentKey === "TOEFL Day 3" && <><AdvancedDayMaterial day={3} /><AdvancedDayTest day={3} /><AdvancedDayAnswers day={3} /></>}
